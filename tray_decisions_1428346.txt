@@ -1,0 +1,13 @@
+=== picklist_id=1428346 ===
+[tray][noop] vor=4032308 ppc=2 base=3.000 with=0 without=6 -> desired=3.000,hidden = 0.000,final=3.000
+
+[tray][noop] vor=4031521 ppc=2 base=1.000 with=0 without=2 -> desired=1.000,hidden = 0.000,final=1.000
+
+[tray][noop] vor=4032544 ppc=2 base=2.000 with=0 without=4 -> desired=2.000,hidden = 0.000,final=2.000
+
+[tray][noop] vor=4032389 ppc=2 base=1.000 with=0 without=2 -> desired=1.000,hidden = 0.000,final=1.000
+
+[tray][noop] vor=4031573 ppc=2 base=1.500 with=0 without=3 -> desired=1.500,hidden = 0.000,final=1.500
+
+[tray][noop] vor=4031973 ppc=2 base=1.000 with=0 without=2 -> desired=1.000,hidden = 0.000,final=1.000
+

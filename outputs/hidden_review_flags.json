@@ -1,0 +1,114 @@
+[
+  {
+    "severity": "info",
+    "code": "layer_extent_unknown",
+    "message": "Layer 9 has no known visible extent; excluded from hidden search.",
+    "sku": null,
+    "layer_id": 9,
+    "context": {}
+  },
+  {
+    "severity": "warning",
+    "code": "unresolved_missing_package",
+    "message": "4031521 (unit 1 of 2) could not be placed: no lane gap large enough found on any eligible layer.",
+    "sku": "4031521",
+    "layer_id": null,
+    "context": {}
+  },
+  {
+    "severity": "warning",
+    "code": "unresolved_missing_package",
+    "message": "4031521 (unit 2 of 2) could not be placed: no lane gap large enough found on any eligible layer.",
+    "sku": "4031521",
+    "layer_id": null,
+    "context": {}
+  },
+  {
+    "severity": "warning",
+    "code": "unresolved_missing_package",
+    "message": "4031573 (unit 1 of 3) could not be placed: no lane gap large enough found on any eligible layer.",
+    "sku": "4031573",
+    "layer_id": null,
+    "context": {}
+  },
+  {
+    "severity": "warning",
+    "code": "unresolved_missing_package",
+    "message": "4031573 (unit 2 of 3) could not be placed: no lane gap large enough found on any eligible layer.",
+    "sku": "4031573",
+    "layer_id": null,
+    "context": {}
+  },
+  {
+    "severity": "warning",
+    "code": "unresolved_missing_package",
+    "message": "4031573 (unit 3 of 3) could not be placed: no lane gap large enough found on any eligible layer.",
+    "sku": "4031573",
+    "layer_id": null,
+    "context": {}
+  },
+  {
+    "severity": "warning",
+    "code": "unresolved_missing_package",
+    "message": "4031973 (unit 1 of 2) could not be placed: no lane gap large enough found on any eligible layer.",
+    "sku": "4031973",
+    "layer_id": null,
+    "context": {}
+  },
+  {
+    "severity": "warning",
+    "code": "unresolved_missing_package",
+    "message": "4031973 (unit 2 of 2) could not be placed: no lane gap large enough found on any eligible layer.",
+    "sku": "4031973",
+    "layer_id": null,
+    "context": {}
+  },
+  {
+    "severity": "warning",
+    "code": "unresolved_missing_package",
+    "message": "4032308 (unit 1 of 2) could not be placed: no lane gap large enough found on any eligible layer.",
+    "sku": "4032308",
+    "layer_id": null,
+    "context": {}
+  },
+  {
+    "severity": "warning",
+    "code": "unresolved_missing_package",
+    "message": "4032308 (unit 2 of 2) could not be placed: no lane gap large enough found on any eligible layer.",
+    "sku": "4032308",
+    "layer_id": null,
+    "context": {}
+  },
+  {
+    "severity": "info",
+    "code": "unexplained_residual_space",
+    "message": "Layer 3 retains 30% unexplained free space after lane-fill completion.",
+    "sku": null,
+    "layer_id": 3,
+    "context": {}
+  },
+  {
+    "severity": "info",
+    "code": "unexplained_residual_space",
+    "message": "Layer 4 retains 32% unexplained free space after lane-fill completion.",
+    "sku": null,
+    "layer_id": 4,
+    "context": {}
+  },
+  {
+    "severity": "info",
+    "code": "unexplained_residual_space",
+    "message": "Layer 5 retains 21% unexplained free space after lane-fill completion.",
+    "sku": null,
+    "layer_id": 5,
+    "context": {}
+  },
+  {
+    "severity": "info",
+    "code": "unexplained_residual_space",
+    "message": "Layer 6 retains 19% unexplained free space after lane-fill completion.",
+    "sku": null,
+    "layer_id": 6,
+    "context": {}
+  }
+]

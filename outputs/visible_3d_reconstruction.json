@@ -1,0 +1,3324 @@
+{
+  "coordinate_system": {
+    "name": "pallet_world",
+    "units": "inches",
+    "axes": {
+      "x": "left_to_right_from_front",
+      "y": "front_to_back",
+      "z": "up_from_pallet_base"
+    },
+    "unknown_coordinate_value": null
+  },
+  "pallet": {
+    "width": null,
+    "depth": null,
+    "dimensions_source": "visible_corner_stitching"
+  },
+  "reconstruction_type": "visible_only",
+  "layers": [
+    {
+      "id": 1,
+      "z_min": 0.0,
+      "z_max": 8.0,
+      "height": 8.0,
+      "visible_x_extent": 41.89,
+      "visible_y_extent": 36.026,
+      "carton_count": 7
+    },
+    {
+      "id": 2,
+      "z_min": 8.0,
+      "z_max": 16.0,
+      "height": 8.0,
+      "visible_x_extent": 41.862,
+      "visible_y_extent": 36.025,
+      "carton_count": 7
+    },
+    {
+      "id": 3,
+      "z_min": 16.0,
+      "z_max": 25.06,
+      "height": 9.06,
+      "visible_x_extent": 39.845,
+      "visible_y_extent": 33.368,
+      "carton_count": 11
+    },
+    {
+      "id": 4,
+      "z_min": 25.06,
+      "z_max": 34.12,
+      "height": 9.06,
+      "visible_x_extent": 38.727,
+      "visible_y_extent": 35.343,
+      "carton_count": 11
+    },
+    {
+      "id": 5,
+      "z_min": 34.12,
+      "z_max": 42.61,
+      "height": 8.49,
+      "visible_x_extent": 39.529,
+      "visible_y_extent": 31.098,
+      "carton_count": 9
+    },
+    {
+      "id": 6,
+      "z_min": 42.61,
+      "z_max": 52.61,
+      "height": 10.0,
+      "visible_x_extent": 37.625,
+      "visible_y_extent": 34.66,
+      "carton_count": 9
+    },
+    {
+      "id": 7,
+      "z_min": 52.61,
+      "z_max": 61.18,
+      "height": 8.57,
+      "visible_x_extent": 24.03,
+      "visible_y_extent": 29.6,
+      "carton_count": 5
+    },
+    {
+      "id": 8,
+      "z_min": 61.18,
+      "z_max": 69.75,
+      "height": 8.57,
+      "visible_x_extent": 23.14,
+      "visible_y_extent": 29.17,
+      "carton_count": 5
+    },
+    {
+      "id": 9,
+      "z_min": 69.75,
+      "z_max": 78.32,
+      "height": 8.57,
+      "visible_x_extent": null,
+      "visible_y_extent": 9.02,
+      "carton_count": 1
+    }
+  ],
+  "cartons": [
+    {
+      "productId": 1,
+      "sku": "100675",
+      "layer": 1,
+      "faces": [
+        "left"
+      ],
+      "visible": true,
+      "inferred": false,
+      "dimensions": {
+        "length": 17.75,
+        "width": 12.0,
+        "height": 8.0
+      },
+      "bounds": {
+        "x_min": 0.0,
+        "x_max": 17.75,
+        "x_center": 8.875,
+        "y_min": 12.0,
+        "y_max": 24.0,
+        "y_center": 18.0,
+        "z_min": 0.0,
+        "z_max": 8.0,
+        "z_center": 4.0
+      },
+      "source_observation_count": 1,
+      "source_faces": [
+        {
+          "face": "left",
+          "world": {
+            "x_min": 0.0,
+            "x_max": 17.75,
+            "x_center": 8.875,
+            "y_min": 12.0,
+            "y_max": 24.0,
+            "y_center": 18.0,
+            "z_min": 0.0,
+            "z_max": 8.0,
+            "z_center": 4.0
+          }
+        }
+      ]
+    },
+    {
+      "productId": 10,
+      "sku": "100675",
+      "layer": 1,
+      "faces": [
+        "front",
+        "left"
+      ],
+      "visible": true,
+      "inferred": false,
+      "dimensions": {
+        "length": 17.75,
+        "width": 12.0,
+        "height": 8.0
+      },
+      "bounds": {
+        "x_min": 0.0,
+        "x_max": 17.75,
+        "x_center": 8.875,
+        "y_min": 0.0,
+        "y_max": 12.0,
+        "y_center": 6.0,
+        "z_min": 0.0,
+        "z_max": 8.0,
+        "z_center": 4.0
+      },
+      "source_observation_count": 2,
+      "source_faces": [
+        {
+          "face": "front",
+          "world": {
+            "x_min": 0.0,
+            "x_max": 17.75,
+            "x_center": 8.875,
+            "y_min": 0.0,
+            "y_max": 12.0,
+            "y_center": 6.0,
+            "z_min": 0.0,
+            "z_max": 8.0,
+            "z_center": 4.0
+          }
+        },
+        {
+          "face": "left",
+          "world": {
+            "x_min": 0.0,
+            "x_max": 17.75,
+            "x_center": 8.875,
+            "y_min": 0.0,
+            "y_max": 12.0,
+            "y_center": 6.0,
+            "z_min": 0.0,
+            "z_max": 8.0,
+            "z_center": 4.0
+          }
+        }
+      ]
+    },
+    {
+      "productId": 18,
+      "sku": "100675",
+      "layer": 1,
+      "faces": [
+        "back",
+        "left"
+      ],
+      "visible": true,
+      "inferred": false,
+      "dimensions": {
+        "length": 17.75,
+        "width": 12.0,
+        "height": 8.0
+      },
+      "bounds": {
+        "x_min": 0.0,
+        "x_max": 17.75,
+        "x_center": 8.875,
+        "y_min": 24.026,
+        "y_max": 36.026,
+        "y_center": 30.026,
+        "z_min": 0.0,
+        "z_max": 8.0,
+        "z_center": 4.0
+      },
+      "source_observation_count": 2,
+      "source_faces": [
+        {
+          "face": "back",
+          "world": {
+            "x_min": 0.0,
+            "x_max": 17.75,
+            "x_center": 8.875,
+            "y_min": 24.026,
+            "y_max": 36.026,
+            "y_center": 30.026,
+            "z_min": 0.0,
+            "z_max": 8.0,
+            "z_center": 4.0
+          }
+        },
+        {
+          "face": "left",
+          "world": {
+            "x_min": 0.0,
+            "x_max": 17.75,
+            "x_center": 8.875,
+            "y_min": 24.026,
+            "y_max": 36.026,
+            "y_center": 30.026,
+            "z_min": 0.0,
+            "z_max": 8.0,
+            "z_center": 4.0
+          }
+        }
+      ]
+    },
+    {
+      "productId": 33,
+      "sku": "100675",
+      "layer": 1,
+      "faces": [
+        "back",
+        "right"
+      ],
+      "visible": true,
+      "inferred": false,
+      "dimensions": {
+        "length": 17.75,
+        "width": 12.0,
+        "height": 8.0
+      },
+      "bounds": {
+        "x_min": 29.89,
+        "x_max": 41.89,
+        "x_center": 35.89,
+        "y_min": 17.75,
+        "y_max": 35.5,
+        "y_center": 26.625,
+        "z_min": 0.0,
+        "z_max": 8.0,
+        "z_center": 4.0
+      },
+      "source_observation_count": 2,
+      "source_faces": [
+        {
+          "face": "back",
+          "world": {
+            "x_min": 29.89,
+            "x_max": 41.89,
+            "x_center": 35.89,
+            "y_min": 17.75,
+            "y_max": 35.5,
+            "y_center": 26.625,
+            "z_min": 0.0,
+            "z_max": 8.0,
+            "z_center": 4.0
+          }
+        },
+        {
+          "face": "right",
+          "world": {
+            "x_min": 29.89,
+            "x_max": 41.89,
+            "x_center": 35.89,
+            "y_min": 17.75,
+            "y_max": 35.5,
+            "y_center": 26.625,
+            "z_min": 0.0,
+            "z_max": 8.0,
+            "z_center": 4.0
+          }
+        }
+      ]
+    },
+    {
+      "productId": 39,
+      "sku": "100675",
+      "layer": 1,
+      "faces": [
+        "front",
+        "right"
+      ],
+      "visible": true,
+      "inferred": false,
+      "dimensions": {
+        "length": 17.75,
+        "width": 12.0,
+        "height": 8.0
+      },
+      "bounds": {
+        "x_min": 29.75,
+        "x_max": 41.75,
+        "x_center": 35.75,
+        "y_min": 0.0,
+        "y_max": 17.75,
+        "y_center": 8.875,
+        "z_min": 0.0,
+        "z_max": 8.0,
+        "z_center": 4.0
+      },
+      "source_observation_count": 2,
+      "source_faces": [
+        {
+          "face": "front",
+          "world": {
+            "x_min": 29.75,
+            "x_max": 41.75,
+            "x_center": 35.75,
+            "y_min": 0.0,
+            "y_max": 17.75,
+            "y_center": 8.875,
+            "z_min": 0.0,
+            "z_max": 8.0,
+            "z_center": 4.0
+          }
+        },
+        {
+          "face": "right",
+          "world": {
+            "x_min": 29.75,
+            "x_max": 41.75,
+            "x_center": 35.75,
+            "y_min": 0.0,
+            "y_max": 17.75,
+            "y_center": 8.875,
+            "z_min": 0.0,
+            "z_max": 8.0,
+            "z_center": 4.0
+          }
+        }
+      ]
+    },
+    {
+      "productId": 45,
+      "sku": "100675",
+      "layer": 1,
+      "faces": [
+        "front"
+      ],
+      "visible": true,
+      "inferred": false,
+      "dimensions": {
+        "length": 17.75,
+        "width": 12.0,
+        "height": 8.0
+      },
+      "bounds": {
+        "x_min": 17.75,
+        "x_max": 29.75,
+        "x_center": 23.75,
+        "y_min": 0.0,
+        "y_max": 17.75,
+        "y_center": 8.875,
+        "z_min": 0.0,
+        "z_max": 8.0,
+        "z_center": 4.0
+      },
+      "source_observation_count": 1,
+      "source_faces": [
+        {
+          "face": "front",
+          "world": {
+            "x_min": 17.75,
+            "x_max": 29.75,
+            "x_center": 23.75,
+            "y_min": 0.0,
+            "y_max": 17.75,
+            "y_center": 8.875,
+            "z_min": 0.0,
+            "z_max": 8.0,
+            "z_center": 4.0
+          }
+        }
+      ]
+    },
+    {
+      "productId": 55,
+      "sku": "100675",
+      "layer": 1,
+      "faces": [
+        "back"
+      ],
+      "visible": true,
+      "inferred": false,
+      "dimensions": {
+        "length": 17.75,
+        "width": 12.0,
+        "height": 8.0
+      },
+      "bounds": {
+        "x_min": 17.89,
+        "x_max": 29.89,
+        "x_center": 23.89,
+        "y_min": 18.276,
+        "y_max": 36.026,
+        "y_center": 27.151,
+        "z_min": 0.0,
+        "z_max": 8.0,
+        "z_center": 4.0
+      },
+      "source_observation_count": 1,
+      "source_faces": [
+        {
+          "face": "back",
+          "world": {
+            "x_min": 17.89,
+            "x_max": 29.89,
+            "x_center": 23.89,
+            "y_min": 18.276,
+            "y_max": 36.026,
+            "y_center": 27.151,
+            "z_min": 0.0,
+            "z_max": 8.0,
+            "z_center": 4.0
+          }
+        }
+      ]
+    },
+    {
+      "productId": 2,
+      "sku": "100675",
+      "layer": 2,
+      "faces": [
+        "left"
+      ],
+      "visible": true,
+      "inferred": false,
+      "dimensions": {
+        "length": 17.75,
+        "width": 12.0,
+        "height": 8.0
+      },
+      "bounds": {
+        "x_min": 0.0,
+        "x_max": 17.75,
+        "x_center": 8.875,
+        "y_min": 12.025,
+        "y_max": 24.025,
+        "y_center": 18.025,
+        "z_min": 8.0,
+        "z_max": 16.0,
+        "z_center": 12.0
+      },
+      "source_observation_count": 1,
+      "source_faces": [
+        {
+          "face": "left",
+          "world": {
+            "x_min": 0.0,
+            "x_max": 17.75,
+            "x_center": 8.875,
+            "y_min": 12.025,
+            "y_max": 24.025,
+            "y_center": 18.025,
+            "z_min": 8.0,
+            "z_max": 16.0,
+            "z_center": 12.0
+          }
+        }
+      ]
+    },
+    {
+      "productId": 11,
+      "sku": "100675",
+      "layer": 2,
+      "faces": [
+        "front",
+        "left"
+      ],
+      "visible": true,
+      "inferred": false,
+      "dimensions": {
+        "length": 17.75,
+        "width": 12.0,
+        "height": 8.0
+      },
+      "bounds": {
+        "x_min": 0.0,
+        "x_max": 17.75,
+        "x_center": 8.875,
+        "y_min": 0.0,
+        "y_max": 12.0,
+        "y_center": 6.0,
+        "z_min": 8.0,
+        "z_max": 16.0,
+        "z_center": 12.0
+      },
+      "source_observation_count": 2,
+      "source_faces": [
+        {
+          "face": "front",
+          "world": {
+            "x_min": 0.0,
+            "x_max": 17.75,
+            "x_center": 8.875,
+            "y_min": 0.0,
+            "y_max": 12.0,
+            "y_center": 6.0,
+            "z_min": 8.0,
+            "z_max": 16.0,
+            "z_center": 12.0
+          }
+        },
+        {
+          "face": "left",
+          "world": {
+            "x_min": 0.0,
+            "x_max": 17.75,
+            "x_center": 8.875,
+            "y_min": 0.0,
+            "y_max": 12.0,
+            "y_center": 6.0,
+            "z_min": 8.0,
+            "z_max": 16.0,
+            "z_center": 12.0
+          }
+        }
+      ]
+    },
+    {
+      "productId": 19,
+      "sku": "100675",
+      "layer": 2,
+      "faces": [
+        "back",
+        "left"
+      ],
+      "visible": true,
+      "inferred": false,
+      "dimensions": {
+        "length": 17.75,
+        "width": 12.0,
+        "height": 8.0
+      },
+      "bounds": {
+        "x_min": 0.0,
+        "x_max": 17.75,
+        "x_center": 8.875,
+        "y_min": 24.025,
+        "y_max": 36.025,
+        "y_center": 30.025,
+        "z_min": 8.0,
+        "z_max": 16.0,
+        "z_center": 12.0
+      },
+      "source_observation_count": 2,
+      "source_faces": [
+        {
+          "face": "back",
+          "world": {
+            "x_min": 0.0,
+            "x_max": 17.75,
+            "x_center": 8.875,
+            "y_min": 24.025,
+            "y_max": 36.025,
+            "y_center": 30.025,
+            "z_min": 8.0,
+            "z_max": 16.0,
+            "z_center": 12.0
+          }
+        },
+        {
+          "face": "left",
+          "world": {
+            "x_min": 0.0,
+            "x_max": 17.75,
+            "x_center": 8.875,
+            "y_min": 24.025,
+            "y_max": 36.025,
+            "y_center": 30.025,
+            "z_min": 8.0,
+            "z_max": 16.0,
+            "z_center": 12.0
+          }
+        }
+      ]
+    },
+    {
+      "productId": 34,
+      "sku": "100675",
+      "layer": 2,
+      "faces": [
+        "back",
+        "right"
+      ],
+      "visible": true,
+      "inferred": false,
+      "dimensions": {
+        "length": 17.75,
+        "width": 12.0,
+        "height": 8.0
+      },
+      "bounds": {
+        "x_min": 29.862,
+        "x_max": 41.862,
+        "x_center": 35.862,
+        "y_min": 17.75,
+        "y_max": 35.5,
+        "y_center": 26.625,
+        "z_min": 8.0,
+        "z_max": 16.0,
+        "z_center": 12.0
+      },
+      "source_observation_count": 2,
+      "source_faces": [
+        {
+          "face": "back",
+          "world": {
+            "x_min": 29.862,
+            "x_max": 41.862,
+            "x_center": 35.862,
+            "y_min": 17.75,
+            "y_max": 35.5,
+            "y_center": 26.625,
+            "z_min": 8.0,
+            "z_max": 16.0,
+            "z_center": 12.0
+          }
+        },
+        {
+          "face": "right",
+          "world": {
+            "x_min": 29.862,
+            "x_max": 41.862,
+            "x_center": 35.862,
+            "y_min": 17.75,
+            "y_max": 35.5,
+            "y_center": 26.625,
+            "z_min": 8.0,
+            "z_max": 16.0,
+            "z_center": 12.0
+          }
+        }
+      ]
+    },
+    {
+      "productId": 40,
+      "sku": "100675",
+      "layer": 2,
+      "faces": [
+        "front",
+        "right"
+      ],
+      "visible": true,
+      "inferred": false,
+      "dimensions": {
+        "length": 17.75,
+        "width": 12.0,
+        "height": 8.0
+      },
+      "bounds": {
+        "x_min": 29.75,
+        "x_max": 41.75,
+        "x_center": 35.75,
+        "y_min": 0.0,
+        "y_max": 17.75,
+        "y_center": 8.875,
+        "z_min": 8.0,
+        "z_max": 16.0,
+        "z_center": 12.0
+      },
+      "source_observation_count": 2,
+      "source_faces": [
+        {
+          "face": "front",
+          "world": {
+            "x_min": 29.75,
+            "x_max": 41.75,
+            "x_center": 35.75,
+            "y_min": 0.0,
+            "y_max": 17.75,
+            "y_center": 8.875,
+            "z_min": 8.0,
+            "z_max": 16.0,
+            "z_center": 12.0
+          }
+        },
+        {
+          "face": "right",
+          "world": {
+            "x_min": 29.75,
+            "x_max": 41.75,
+            "x_center": 35.75,
+            "y_min": 0.0,
+            "y_max": 17.75,
+            "y_center": 8.875,
+            "z_min": 8.0,
+            "z_max": 16.0,
+            "z_center": 12.0
+          }
+        }
+      ]
+    },
+    {
+      "productId": 46,
+      "sku": "100675",
+      "layer": 2,
+      "faces": [
+        "front"
+      ],
+      "visible": true,
+      "inferred": false,
+      "dimensions": {
+        "length": 17.75,
+        "width": 12.0,
+        "height": 8.0
+      },
+      "bounds": {
+        "x_min": 17.75,
+        "x_max": 29.75,
+        "x_center": 23.75,
+        "y_min": 0.0,
+        "y_max": 17.75,
+        "y_center": 8.875,
+        "z_min": 8.0,
+        "z_max": 16.0,
+        "z_center": 12.0
+      },
+      "source_observation_count": 1,
+      "source_faces": [
+        {
+          "face": "front",
+          "world": {
+            "x_min": 17.75,
+            "x_max": 29.75,
+            "x_center": 23.75,
+            "y_min": 0.0,
+            "y_max": 17.75,
+            "y_center": 8.875,
+            "z_min": 8.0,
+            "z_max": 16.0,
+            "z_center": 12.0
+          }
+        }
+      ]
+    },
+    {
+      "productId": 56,
+      "sku": "100675",
+      "layer": 2,
+      "faces": [
+        "back"
+      ],
+      "visible": true,
+      "inferred": false,
+      "dimensions": {
+        "length": 17.75,
+        "width": 12.0,
+        "height": 8.0
+      },
+      "bounds": {
+        "x_min": 17.862,
+        "x_max": 29.862,
+        "x_center": 23.862,
+        "y_min": 18.275,
+        "y_max": 36.025,
+        "y_center": 27.15,
+        "z_min": 8.0,
+        "z_max": 16.0,
+        "z_center": 12.0
+      },
+      "source_observation_count": 1,
+      "source_faces": [
+        {
+          "face": "back",
+          "world": {
+            "x_min": 17.862,
+            "x_max": 29.862,
+            "x_center": 23.862,
+            "y_min": 18.275,
+            "y_max": 36.025,
+            "y_center": 27.15,
+            "z_min": 8.0,
+            "z_max": 16.0,
+            "z_center": 12.0
+          }
+        }
+      ]
+    },
+    {
+      "productId": 3,
+      "sku": "4032308",
+      "layer": 3,
+      "faces": [
+        "left"
+      ],
+      "visible": true,
+      "inferred": false,
+      "dimensions": {
+        "length": 8.31,
+        "width": 11.21,
+        "height": 5.36
+      },
+      "bounds": {
+        "x_min": 0.0,
+        "x_max": 8.31,
+        "x_center": 4.155,
+        "y_min": 11.264,
+        "y_max": 22.474,
+        "y_center": 16.869,
+        "z_min": 16.0,
+        "z_max": 21.36,
+        "z_center": 18.68
+      },
+      "source_observation_count": 1,
+      "source_faces": [
+        {
+          "face": "left",
+          "world": {
+            "x_min": 0.0,
+            "x_max": 8.31,
+            "x_center": 4.155,
+            "y_min": 11.264,
+            "y_max": 22.474,
+            "y_center": 16.869,
+            "z_min": 16.0,
+            "z_max": 21.36,
+            "z_center": 18.68
+          }
+        }
+      ]
+    },
+    {
+      "productId": 12,
+      "sku": "4032308",
+      "layer": 3,
+      "faces": [
+        "front",
+        "left"
+      ],
+      "visible": true,
+      "inferred": false,
+      "dimensions": {
+        "length": 8.31,
+        "width": 11.21,
+        "height": 5.36
+      },
+      "bounds": {
+        "x_min": 0.0,
+        "x_max": 8.31,
+        "x_center": 4.155,
+        "y_min": 0.0,
+        "y_max": 11.21,
+        "y_center": 5.605,
+        "z_min": 16.0,
+        "z_max": 21.36,
+        "z_center": 18.68
+      },
+      "source_observation_count": 2,
+      "source_faces": [
+        {
+          "face": "front",
+          "world": {
+            "x_min": 0.0,
+            "x_max": 8.31,
+            "x_center": 4.155,
+            "y_min": 0.0,
+            "y_max": 11.21,
+            "y_center": 5.605,
+            "z_min": 16.0,
+            "z_max": 21.36,
+            "z_center": 18.68
+          }
+        },
+        {
+          "face": "left",
+          "world": {
+            "x_min": 0.0,
+            "x_max": 8.31,
+            "x_center": 4.155,
+            "y_min": 0.0,
+            "y_max": 11.21,
+            "y_center": 5.605,
+            "z_min": 16.0,
+            "z_max": 21.36,
+            "z_center": 18.68
+          }
+        }
+      ]
+    },
+    {
+      "productId": 20,
+      "sku": "4032544",
+      "layer": 3,
+      "faces": [
+        "back",
+        "left"
+      ],
+      "visible": true,
+      "inferred": false,
+      "dimensions": {
+        "length": 7.37,
+        "width": 9.99,
+        "height": 4.7
+      },
+      "bounds": {
+        "x_min": 0.0,
+        "x_max": 7.37,
+        "x_center": 3.685,
+        "y_min": 23.378,
+        "y_max": 33.368,
+        "y_center": 28.373,
+        "z_min": 16.0,
+        "z_max": 20.7,
+        "z_center": 18.35
+      },
+      "source_observation_count": 2,
+      "source_faces": [
+        {
+          "face": "back",
+          "world": {
+            "x_min": 0.0,
+            "x_max": 7.37,
+            "x_center": 3.685,
+            "y_min": 23.378,
+            "y_max": 33.368,
+            "y_center": 28.373,
+            "z_min": 16.0,
+            "z_max": 20.7,
+            "z_center": 18.35
+          }
+        },
+        {
+          "face": "left",
+          "world": {
+            "x_min": 0.0,
+            "x_max": 7.37,
+            "x_center": 3.685,
+            "y_min": 23.378,
+            "y_max": 33.368,
+            "y_center": 28.373,
+            "z_min": 16.0,
+            "z_max": 20.7,
+            "z_center": 18.35
+          }
+        }
+      ]
+    },
+    {
+      "productId": 27,
+      "sku": "4035371",
+      "layer": 3,
+      "faces": [
+        "right"
+      ],
+      "visible": true,
+      "inferred": false,
+      "dimensions": {
+        "length": 7.41,
+        "width": 12.29,
+        "height": 9.06
+      },
+      "bounds": {
+        "x_min": 27.555,
+        "x_max": 39.845,
+        "x_center": 33.7,
+        "y_min": 7.434,
+        "y_max": 14.844,
+        "y_center": 11.139,
+        "z_min": 16.0,
+        "z_max": 25.06,
+        "z_center": 20.53
+      },
+      "source_observation_count": 1,
+      "source_faces": [
+        {
+          "face": "right",
+          "world": {
+            "x_min": 27.555,
+            "x_max": 39.845,
+            "x_center": 33.7,
+            "y_min": 7.434,
+            "y_max": 14.844,
+            "y_center": 11.139,
+            "z_min": 16.0,
+            "z_max": 25.06,
+            "z_center": 20.53
+          }
+        }
+      ]
+    },
+    {
+      "productId": 28,
+      "sku": "4035371",
+      "layer": 3,
+      "faces": [
+        "right"
+      ],
+      "visible": true,
+      "inferred": false,
+      "dimensions": {
+        "length": 7.41,
+        "width": 12.29,
+        "height": 9.06
+      },
+      "bounds": {
+        "x_min": 27.555,
+        "x_max": 39.845,
+        "x_center": 33.7,
+        "y_min": 15.248,
+        "y_max": 22.658,
+        "y_center": 18.953,
+        "z_min": 16.0,
+        "z_max": 25.06,
+        "z_center": 20.53
+      },
+      "source_observation_count": 1,
+      "source_faces": [
+        {
+          "face": "right",
+          "world": {
+            "x_min": 27.555,
+            "x_max": 39.845,
+            "x_center": 33.7,
+            "y_min": 15.248,
+            "y_max": 22.658,
+            "y_center": 18.953,
+            "z_min": 16.0,
+            "z_max": 25.06,
+            "z_center": 20.53
+          }
+        }
+      ]
+    },
+    {
+      "productId": 35,
+      "sku": "4035371",
+      "layer": 3,
+      "faces": [
+        "back",
+        "right"
+      ],
+      "visible": true,
+      "inferred": false,
+      "dimensions": {
+        "length": 7.41,
+        "width": 12.29,
+        "height": 9.06
+      },
+      "bounds": {
+        "x_min": 24.593,
+        "x_max": 36.883,
+        "x_center": 30.738,
+        "y_min": 22.658,
+        "y_max": 30.068,
+        "y_center": 26.363,
+        "z_min": 16.0,
+        "z_max": 25.06,
+        "z_center": 20.53
+      },
+      "source_observation_count": 2,
+      "source_faces": [
+        {
+          "face": "back",
+          "world": {
+            "x_min": 24.593,
+            "x_max": 36.883,
+            "x_center": 30.738,
+            "y_min": 22.658,
+            "y_max": 30.068,
+            "y_center": 26.363,
+            "z_min": 16.0,
+            "z_max": 25.06,
+            "z_center": 20.53
+          }
+        },
+        {
+          "face": "right",
+          "world": {
+            "x_min": 24.593,
+            "x_max": 36.883,
+            "x_center": 30.738,
+            "y_min": 22.658,
+            "y_max": 30.068,
+            "y_center": 26.363,
+            "z_min": 16.0,
+            "z_max": 25.06,
+            "z_center": 20.53
+          }
+        }
+      ]
+    },
+    {
+      "productId": 41,
+      "sku": "4035371",
+      "layer": 3,
+      "faces": [
+        "front",
+        "right"
+      ],
+      "visible": true,
+      "inferred": false,
+      "dimensions": {
+        "length": 7.41,
+        "width": 12.29,
+        "height": 9.06
+      },
+      "bounds": {
+        "x_min": 27.555,
+        "x_max": 39.845,
+        "x_center": 33.7,
+        "y_min": 0.0,
+        "y_max": 7.41,
+        "y_center": 3.705,
+        "z_min": 16.0,
+        "z_max": 25.06,
+        "z_center": 20.53
+      },
+      "source_observation_count": 2,
+      "source_faces": [
+        {
+          "face": "front",
+          "world": {
+            "x_min": 27.555,
+            "x_max": 39.845,
+            "x_center": 33.7,
+            "y_min": 0.0,
+            "y_max": 7.41,
+            "y_center": 3.705,
+            "z_min": 16.0,
+            "z_max": 25.06,
+            "z_center": 20.53
+          }
+        },
+        {
+          "face": "right",
+          "world": {
+            "x_min": 27.555,
+            "x_max": 39.845,
+            "x_center": 33.7,
+            "y_min": 0.0,
+            "y_max": 7.41,
+            "y_center": 3.705,
+            "z_min": 16.0,
+            "z_max": 25.06,
+            "z_center": 20.53
+          }
+        }
+      ]
+    },
+    {
+      "productId": 47,
+      "sku": "4031573",
+      "layer": 3,
+      "faces": [
+        "front"
+      ],
+      "visible": true,
+      "inferred": false,
+      "dimensions": {
+        "length": 7.08,
+        "width": 9.43,
+        "height": 5.12
+      },
+      "bounds": {
+        "x_min": 18.125,
+        "x_max": 27.555,
+        "x_center": 22.84,
+        "y_min": 0.0,
+        "y_max": 7.08,
+        "y_center": 3.54,
+        "z_min": 16.0,
+        "z_max": 21.12,
+        "z_center": 18.56
+      },
+      "source_observation_count": 1,
+      "source_faces": [
+        {
+          "face": "front",
+          "world": {
+            "x_min": 18.125,
+            "x_max": 27.555,
+            "x_center": 22.84,
+            "y_min": 0.0,
+            "y_max": 7.08,
+            "y_center": 3.54,
+            "z_min": 16.0,
+            "z_max": 21.12,
+            "z_center": 18.56
+          }
+        }
+      ]
+    },
+    {
+      "productId": 48,
+      "sku": "4032308",
+      "layer": 3,
+      "faces": [
+        "front"
+      ],
+      "visible": true,
+      "inferred": false,
+      "dimensions": {
+        "length": 8.31,
+        "width": 11.21,
+        "height": 5.36
+      },
+      "bounds": {
+        "x_min": 8.31,
+        "x_max": 16.62,
+        "x_center": 12.465,
+        "y_min": 0.0,
+        "y_max": 11.21,
+        "y_center": 5.605,
+        "z_min": 16.0,
+        "z_max": 21.36,
+        "z_center": 18.68
+      },
+      "source_observation_count": 1,
+      "source_faces": [
+        {
+          "face": "front",
+          "world": {
+            "x_min": 8.31,
+            "x_max": 16.62,
+            "x_center": 12.465,
+            "y_min": 0.0,
+            "y_max": 11.21,
+            "y_center": 5.605,
+            "z_min": 16.0,
+            "z_max": 21.36,
+            "z_center": 18.68
+          }
+        }
+      ]
+    },
+    {
+      "productId": 57,
+      "sku": "4031573",
+      "layer": 3,
+      "faces": [
+        "back"
+      ],
+      "visible": true,
+      "inferred": false,
+      "dimensions": {
+        "length": 7.08,
+        "width": 9.43,
+        "height": 5.12
+      },
+      "bounds": {
+        "x_min": 14.766,
+        "x_max": 24.196,
+        "x_center": 19.481,
+        "y_min": 26.288,
+        "y_max": 33.368,
+        "y_center": 29.828,
+        "z_min": 16.0,
+        "z_max": 21.12,
+        "z_center": 18.56
+      },
+      "source_observation_count": 1,
+      "source_faces": [
+        {
+          "face": "back",
+          "world": {
+            "x_min": 14.766,
+            "x_max": 24.196,
+            "x_center": 19.481,
+            "y_min": 26.288,
+            "y_max": 33.368,
+            "y_center": 29.828,
+            "z_min": 16.0,
+            "z_max": 21.12,
+            "z_center": 18.56
+          }
+        }
+      ]
+    },
+    {
+      "productId": 58,
+      "sku": "4032544",
+      "layer": 3,
+      "faces": [
+        "back"
+      ],
+      "visible": true,
+      "inferred": false,
+      "dimensions": {
+        "length": 7.37,
+        "width": 9.99,
+        "height": 4.7
+      },
+      "bounds": {
+        "x_min": 7.37,
+        "x_max": 14.74,
+        "x_center": 11.055,
+        "y_min": 23.378,
+        "y_max": 33.368,
+        "y_center": 28.373,
+        "z_min": 16.0,
+        "z_max": 20.7,
+        "z_center": 18.35
+      },
+      "source_observation_count": 1,
+      "source_faces": [
+        {
+          "face": "back",
+          "world": {
+            "x_min": 7.37,
+            "x_max": 14.74,
+            "x_center": 11.055,
+            "y_min": 23.378,
+            "y_max": 33.368,
+            "y_center": 28.373,
+            "z_min": 16.0,
+            "z_max": 20.7,
+            "z_center": 18.35
+          }
+        }
+      ]
+    },
+    {
+      "productId": 4,
+      "sku": "4032308",
+      "layer": 4,
+      "faces": [
+        "left"
+      ],
+      "visible": true,
+      "inferred": false,
+      "dimensions": {
+        "length": 8.31,
+        "width": 11.21,
+        "height": 5.36
+      },
+      "bounds": {
+        "x_min": 0.0,
+        "x_max": 8.31,
+        "x_center": 4.155,
+        "y_min": 12.122,
+        "y_max": 23.332,
+        "y_center": 17.727,
+        "z_min": 25.06,
+        "z_max": 30.42,
+        "z_center": 27.74
+      },
+      "source_observation_count": 1,
+      "source_faces": [
+        {
+          "face": "left",
+          "world": {
+            "x_min": 0.0,
+            "x_max": 8.31,
+            "x_center": 4.155,
+            "y_min": 12.122,
+            "y_max": 23.332,
+            "y_center": 17.727,
+            "z_min": 25.06,
+            "z_max": 30.42,
+            "z_center": 27.74
+          }
+        }
+      ]
+    },
+    {
+      "productId": 13,
+      "sku": "4032308",
+      "layer": 4,
+      "faces": [
+        "front",
+        "left"
+      ],
+      "visible": true,
+      "inferred": false,
+      "dimensions": {
+        "length": 8.31,
+        "width": 11.21,
+        "height": 5.36
+      },
+      "bounds": {
+        "x_min": 0.0,
+        "x_max": 8.31,
+        "x_center": 4.155,
+        "y_min": 0.0,
+        "y_max": 11.21,
+        "y_center": 5.605,
+        "z_min": 25.06,
+        "z_max": 30.42,
+        "z_center": 27.74
+      },
+      "source_observation_count": 2,
+      "source_faces": [
+        {
+          "face": "front",
+          "world": {
+            "x_min": 0.0,
+            "x_max": 8.31,
+            "x_center": 4.155,
+            "y_min": 0.0,
+            "y_max": 11.21,
+            "y_center": 5.605,
+            "z_min": 25.06,
+            "z_max": 30.42,
+            "z_center": 27.74
+          }
+        },
+        {
+          "face": "left",
+          "world": {
+            "x_min": 0.0,
+            "x_max": 8.31,
+            "x_center": 4.155,
+            "y_min": 0.0,
+            "y_max": 11.21,
+            "y_center": 5.605,
+            "z_min": 25.06,
+            "z_max": 30.42,
+            "z_center": 27.74
+          }
+        }
+      ]
+    },
+    {
+      "productId": 21,
+      "sku": "4032544",
+      "layer": 4,
+      "faces": [
+        "back",
+        "left"
+      ],
+      "visible": true,
+      "inferred": false,
+      "dimensions": {
+        "length": 7.37,
+        "width": 9.99,
+        "height": 4.7
+      },
+      "bounds": {
+        "x_min": 0.0,
+        "x_max": 7.37,
+        "x_center": 3.685,
+        "y_min": 25.353,
+        "y_max": 35.343,
+        "y_center": 30.348,
+        "z_min": 25.06,
+        "z_max": 29.76,
+        "z_center": 27.41
+      },
+      "source_observation_count": 2,
+      "source_faces": [
+        {
+          "face": "back",
+          "world": {
+            "x_min": 0.0,
+            "x_max": 7.37,
+            "x_center": 3.685,
+            "y_min": 25.353,
+            "y_max": 35.343,
+            "y_center": 30.348,
+            "z_min": 25.06,
+            "z_max": 29.76,
+            "z_center": 27.41
+          }
+        },
+        {
+          "face": "left",
+          "world": {
+            "x_min": 0.0,
+            "x_max": 7.37,
+            "x_center": 3.685,
+            "y_min": 25.353,
+            "y_max": 35.343,
+            "y_center": 30.348,
+            "z_min": 25.06,
+            "z_max": 29.76,
+            "z_center": 27.41
+          }
+        }
+      ]
+    },
+    {
+      "productId": 29,
+      "sku": "4035371",
+      "layer": 4,
+      "faces": [
+        "right"
+      ],
+      "visible": true,
+      "inferred": false,
+      "dimensions": {
+        "length": 7.41,
+        "width": 12.29,
+        "height": 9.06
+      },
+      "bounds": {
+        "x_min": 26.437,
+        "x_max": 38.727,
+        "x_center": 32.582,
+        "y_min": 7.41,
+        "y_max": 14.82,
+        "y_center": 11.115,
+        "z_min": 25.06,
+        "z_max": 34.12,
+        "z_center": 29.59
+      },
+      "source_observation_count": 1,
+      "source_faces": [
+        {
+          "face": "right",
+          "world": {
+            "x_min": 26.437,
+            "x_max": 38.727,
+            "x_center": 32.582,
+            "y_min": 7.41,
+            "y_max": 14.82,
+            "y_center": 11.115,
+            "z_min": 25.06,
+            "z_max": 34.12,
+            "z_center": 29.59
+          }
+        }
+      ]
+    },
+    {
+      "productId": 30,
+      "sku": "4035371",
+      "layer": 4,
+      "faces": [
+        "right"
+      ],
+      "visible": true,
+      "inferred": false,
+      "dimensions": {
+        "length": 7.41,
+        "width": 12.29,
+        "height": 9.06
+      },
+      "bounds": {
+        "x_min": 26.437,
+        "x_max": 38.727,
+        "x_center": 32.582,
+        "y_min": 15.598,
+        "y_max": 23.008,
+        "y_center": 19.303,
+        "z_min": 25.06,
+        "z_max": 34.12,
+        "z_center": 29.59
+      },
+      "source_observation_count": 1,
+      "source_faces": [
+        {
+          "face": "right",
+          "world": {
+            "x_min": 26.437,
+            "x_max": 38.727,
+            "x_center": 32.582,
+            "y_min": 15.598,
+            "y_max": 23.008,
+            "y_center": 19.303,
+            "z_min": 25.06,
+            "z_max": 34.12,
+            "z_center": 29.59
+          }
+        }
+      ]
+    },
+    {
+      "productId": 36,
+      "sku": "4035371",
+      "layer": 4,
+      "faces": [
+        "back",
+        "right"
+      ],
+      "visible": true,
+      "inferred": false,
+      "dimensions": {
+        "length": 7.41,
+        "width": 12.29,
+        "height": 9.06
+      },
+      "bounds": {
+        "x_min": 24.989,
+        "x_max": 37.279,
+        "x_center": 31.134,
+        "y_min": 23.008,
+        "y_max": 30.418,
+        "y_center": 26.713,
+        "z_min": 25.06,
+        "z_max": 34.12,
+        "z_center": 29.59
+      },
+      "source_observation_count": 2,
+      "source_faces": [
+        {
+          "face": "back",
+          "world": {
+            "x_min": 24.989,
+            "x_max": 37.279,
+            "x_center": 31.134,
+            "y_min": 23.008,
+            "y_max": 30.418,
+            "y_center": 26.713,
+            "z_min": 25.06,
+            "z_max": 34.12,
+            "z_center": 29.59
+          }
+        },
+        {
+          "face": "right",
+          "world": {
+            "x_min": 24.989,
+            "x_max": 37.279,
+            "x_center": 31.134,
+            "y_min": 23.008,
+            "y_max": 30.418,
+            "y_center": 26.713,
+            "z_min": 25.06,
+            "z_max": 34.12,
+            "z_center": 29.59
+          }
+        }
+      ]
+    },
+    {
+      "productId": 42,
+      "sku": "4035371",
+      "layer": 4,
+      "faces": [
+        "front",
+        "right"
+      ],
+      "visible": true,
+      "inferred": false,
+      "dimensions": {
+        "length": 7.41,
+        "width": 12.29,
+        "height": 9.06
+      },
+      "bounds": {
+        "x_min": 26.437,
+        "x_max": 38.727,
+        "x_center": 32.582,
+        "y_min": 0.0,
+        "y_max": 7.41,
+        "y_center": 3.705,
+        "z_min": 25.06,
+        "z_max": 34.12,
+        "z_center": 29.59
+      },
+      "source_observation_count": 2,
+      "source_faces": [
+        {
+          "face": "front",
+          "world": {
+            "x_min": 26.437,
+            "x_max": 38.727,
+            "x_center": 32.582,
+            "y_min": 0.0,
+            "y_max": 7.41,
+            "y_center": 3.705,
+            "z_min": 25.06,
+            "z_max": 34.12,
+            "z_center": 29.59
+          }
+        },
+        {
+          "face": "right",
+          "world": {
+            "x_min": 26.437,
+            "x_max": 38.727,
+            "x_center": 32.582,
+            "y_min": 0.0,
+            "y_max": 7.41,
+            "y_center": 3.705,
+            "z_min": 25.06,
+            "z_max": 34.12,
+            "z_center": 29.59
+          }
+        }
+      ]
+    },
+    {
+      "productId": 49,
+      "sku": "4032308",
+      "layer": 4,
+      "faces": [
+        "front"
+      ],
+      "visible": true,
+      "inferred": false,
+      "dimensions": {
+        "length": 8.31,
+        "width": 11.21,
+        "height": 5.36
+      },
+      "bounds": {
+        "x_min": 8.418,
+        "x_max": 16.728,
+        "x_center": 12.573,
+        "y_min": 0.0,
+        "y_max": 11.21,
+        "y_center": 5.605,
+        "z_min": 25.06,
+        "z_max": 30.42,
+        "z_center": 27.74
+      },
+      "source_observation_count": 1,
+      "source_faces": [
+        {
+          "face": "front",
+          "world": {
+            "x_min": 8.418,
+            "x_max": 16.728,
+            "x_center": 12.573,
+            "y_min": 0.0,
+            "y_max": 11.21,
+            "y_center": 5.605,
+            "z_min": 25.06,
+            "z_max": 30.42,
+            "z_center": 27.74
+          }
+        }
+      ]
+    },
+    {
+      "productId": 50,
+      "sku": "4031573",
+      "layer": 4,
+      "faces": [
+        "front"
+      ],
+      "visible": true,
+      "inferred": false,
+      "dimensions": {
+        "length": 7.08,
+        "width": 9.43,
+        "height": 5.12
+      },
+      "bounds": {
+        "x_min": 17.007,
+        "x_max": 26.437,
+        "x_center": 21.722,
+        "y_min": 0.0,
+        "y_max": 7.08,
+        "y_center": 3.54,
+        "z_min": 25.06,
+        "z_max": 30.18,
+        "z_center": 27.62
+      },
+      "source_observation_count": 1,
+      "source_faces": [
+        {
+          "face": "front",
+          "world": {
+            "x_min": 17.007,
+            "x_max": 26.437,
+            "x_center": 21.722,
+            "y_min": 0.0,
+            "y_max": 7.08,
+            "y_center": 3.54,
+            "z_min": 25.06,
+            "z_max": 30.18,
+            "z_center": 27.62
+          }
+        }
+      ]
+    },
+    {
+      "productId": 59,
+      "sku": "4031973",
+      "layer": 4,
+      "faces": [
+        "back"
+      ],
+      "visible": true,
+      "inferred": false,
+      "dimensions": {
+        "length": 7.43,
+        "width": 9.87,
+        "height": 4.77
+      },
+      "bounds": {
+        "x_min": 14.74,
+        "x_max": 24.61,
+        "x_center": 19.675,
+        "y_min": 27.913,
+        "y_max": 35.343,
+        "y_center": 31.628,
+        "z_min": 25.06,
+        "z_max": 29.83,
+        "z_center": 27.445
+      },
+      "source_observation_count": 1,
+      "source_faces": [
+        {
+          "face": "back",
+          "world": {
+            "x_min": 14.74,
+            "x_max": 24.61,
+            "x_center": 19.675,
+            "y_min": 27.913,
+            "y_max": 35.343,
+            "y_center": 31.628,
+            "z_min": 25.06,
+            "z_max": 29.83,
+            "z_center": 27.445
+          }
+        }
+      ]
+    },
+    {
+      "productId": 60,
+      "sku": "4032544",
+      "layer": 4,
+      "faces": [
+        "back"
+      ],
+      "visible": true,
+      "inferred": false,
+      "dimensions": {
+        "length": 7.37,
+        "width": 9.99,
+        "height": 4.7
+      },
+      "bounds": {
+        "x_min": 7.37,
+        "x_max": 14.74,
+        "x_center": 11.055,
+        "y_min": 25.353,
+        "y_max": 35.343,
+        "y_center": 30.348,
+        "z_min": 25.06,
+        "z_max": 29.76,
+        "z_center": 27.41
+      },
+      "source_observation_count": 1,
+      "source_faces": [
+        {
+          "face": "back",
+          "world": {
+            "x_min": 7.37,
+            "x_max": 14.74,
+            "x_center": 11.055,
+            "y_min": 25.353,
+            "y_max": 35.343,
+            "y_center": 30.348,
+            "z_min": 25.06,
+            "z_max": 29.76,
+            "z_center": 27.41
+          }
+        }
+      ]
+    },
+    {
+      "productId": 5,
+      "sku": "402619",
+      "layer": 5,
+      "faces": [
+        "left"
+      ],
+      "visible": true,
+      "inferred": false,
+      "dimensions": {
+        "length": 9.26,
+        "width": 13.66,
+        "height": 6.27
+      },
+      "bounds": {
+        "x_min": 0.0,
+        "x_max": 13.66,
+        "x_center": 6.83,
+        "y_min": 9.26,
+        "y_max": 18.52,
+        "y_center": 13.89,
+        "z_min": 34.12,
+        "z_max": 40.39,
+        "z_center": 37.255
+      },
+      "source_observation_count": 1,
+      "source_faces": [
+        {
+          "face": "left",
+          "world": {
+            "x_min": 0.0,
+            "x_max": 13.66,
+            "x_center": 6.83,
+            "y_min": 9.26,
+            "y_max": 18.52,
+            "y_center": 13.89,
+            "z_min": 34.12,
+            "z_max": 40.39,
+            "z_center": 37.255
+          }
+        }
+      ]
+    },
+    {
+      "productId": 14,
+      "sku": "402619",
+      "layer": 5,
+      "faces": [
+        "front",
+        "left"
+      ],
+      "visible": true,
+      "inferred": false,
+      "dimensions": {
+        "length": 9.26,
+        "width": 13.66,
+        "height": 6.27
+      },
+      "bounds": {
+        "x_min": 0.0,
+        "x_max": 13.66,
+        "x_center": 6.83,
+        "y_min": 0.0,
+        "y_max": 9.26,
+        "y_center": 4.63,
+        "z_min": 34.12,
+        "z_max": 40.39,
+        "z_center": 37.255
+      },
+      "source_observation_count": 2,
+      "source_faces": [
+        {
+          "face": "front",
+          "world": {
+            "x_min": 0.0,
+            "x_max": 13.66,
+            "x_center": 6.83,
+            "y_min": 0.0,
+            "y_max": 9.26,
+            "y_center": 4.63,
+            "z_min": 34.12,
+            "z_max": 40.39,
+            "z_center": 37.255
+          }
+        },
+        {
+          "face": "left",
+          "world": {
+            "x_min": 0.0,
+            "x_max": 13.66,
+            "x_center": 6.83,
+            "y_min": 0.0,
+            "y_max": 9.26,
+            "y_center": 4.63,
+            "z_min": 34.12,
+            "z_max": 40.39,
+            "z_center": 37.255
+          }
+        }
+      ]
+    },
+    {
+      "productId": 22,
+      "sku": "4032389",
+      "layer": 5,
+      "faces": [
+        "back",
+        "left"
+      ],
+      "visible": true,
+      "inferred": false,
+      "dimensions": {
+        "length": 7.87,
+        "width": 10.61,
+        "height": 4.99
+      },
+      "bounds": {
+        "x_min": 0.0,
+        "x_max": 7.87,
+        "x_center": 3.935,
+        "y_min": 20.488,
+        "y_max": 31.098,
+        "y_center": 25.793,
+        "z_min": 34.12,
+        "z_max": 39.11,
+        "z_center": 36.615
+      },
+      "source_observation_count": 2,
+      "source_faces": [
+        {
+          "face": "back",
+          "world": {
+            "x_min": 0.0,
+            "x_max": 7.87,
+            "x_center": 3.935,
+            "y_min": 20.488,
+            "y_max": 31.098,
+            "y_center": 25.793,
+            "z_min": 34.12,
+            "z_max": 39.11,
+            "z_center": 36.615
+          }
+        },
+        {
+          "face": "left",
+          "world": {
+            "x_min": 0.0,
+            "x_max": 7.87,
+            "x_center": 3.935,
+            "y_min": 20.488,
+            "y_max": 31.098,
+            "y_center": 25.793,
+            "z_min": 34.12,
+            "z_max": 39.11,
+            "z_center": 36.615
+          }
+        }
+      ]
+    },
+    {
+      "productId": 31,
+      "sku": "4031593",
+      "layer": 5,
+      "faces": [
+        "right"
+      ],
+      "visible": true,
+      "inferred": false,
+      "dimensions": {
+        "length": 9.53,
+        "width": 13.81,
+        "height": 8.49
+      },
+      "bounds": {
+        "x_min": 25.719,
+        "x_max": 39.529,
+        "x_center": 32.624,
+        "y_min": 10.03,
+        "y_max": 19.56,
+        "y_center": 14.795,
+        "z_min": 34.12,
+        "z_max": 42.61,
+        "z_center": 38.365
+      },
+      "source_observation_count": 1,
+      "source_faces": [
+        {
+          "face": "right",
+          "world": {
+            "x_min": 25.719,
+            "x_max": 39.529,
+            "x_center": 32.624,
+            "y_min": 10.03,
+            "y_max": 19.56,
+            "y_center": 14.795,
+            "z_min": 34.12,
+            "z_max": 42.61,
+            "z_center": 38.365
+          }
+        }
+      ]
+    },
+    {
+      "productId": 37,
+      "sku": "4031593",
+      "layer": 5,
+      "faces": [
+        "back",
+        "right"
+      ],
+      "visible": true,
+      "inferred": false,
+      "dimensions": {
+        "length": 9.53,
+        "width": 13.81,
+        "height": 8.49
+      },
+      "bounds": {
+        "x_min": 25.719,
+        "x_max": 39.529,
+        "x_center": 32.624,
+        "y_min": 19.853,
+        "y_max": 29.383,
+        "y_center": 24.618,
+        "z_min": 34.12,
+        "z_max": 42.61,
+        "z_center": 38.365
+      },
+      "source_observation_count": 2,
+      "source_faces": [
+        {
+          "face": "back",
+          "world": {
+            "x_min": 25.719,
+            "x_max": 39.529,
+            "x_center": 32.624,
+            "y_min": 19.853,
+            "y_max": 29.383,
+            "y_center": 24.618,
+            "z_min": 34.12,
+            "z_max": 42.61,
+            "z_center": 38.365
+          }
+        },
+        {
+          "face": "right",
+          "world": {
+            "x_min": 25.719,
+            "x_max": 39.529,
+            "x_center": 32.624,
+            "y_min": 19.853,
+            "y_max": 29.383,
+            "y_center": 24.618,
+            "z_min": 34.12,
+            "z_max": 42.61,
+            "z_center": 38.365
+          }
+        }
+      ]
+    },
+    {
+      "productId": 43,
+      "sku": "4032143",
+      "layer": 5,
+      "faces": [
+        "front",
+        "right"
+      ],
+      "visible": true,
+      "inferred": false,
+      "dimensions": {
+        "length": 10.03,
+        "width": 14.22,
+        "height": 8.44
+      },
+      "bounds": {
+        "x_min": 24.527,
+        "x_max": 38.747,
+        "x_center": 31.637,
+        "y_min": 0.0,
+        "y_max": 10.03,
+        "y_center": 5.015,
+        "z_min": 34.12,
+        "z_max": 42.56,
+        "z_center": 38.34
+      },
+      "source_observation_count": 2,
+      "source_faces": [
+        {
+          "face": "front",
+          "world": {
+            "x_min": 24.527,
+            "x_max": 38.747,
+            "x_center": 31.637,
+            "y_min": 0.0,
+            "y_max": 10.03,
+            "y_center": 5.015,
+            "z_min": 34.12,
+            "z_max": 42.56,
+            "z_center": 38.34
+          }
+        },
+        {
+          "face": "right",
+          "world": {
+            "x_min": 24.527,
+            "x_max": 38.747,
+            "x_center": 31.637,
+            "y_min": 0.0,
+            "y_max": 10.03,
+            "y_center": 5.015,
+            "z_min": 34.12,
+            "z_max": 42.56,
+            "z_center": 38.34
+          }
+        }
+      ]
+    },
+    {
+      "productId": 51,
+      "sku": "4031521",
+      "layer": 5,
+      "faces": [
+        "front"
+      ],
+      "visible": true,
+      "inferred": false,
+      "dimensions": {
+        "length": 7.13,
+        "width": 9.59,
+        "height": 5.07
+      },
+      "bounds": {
+        "x_min": 14.937,
+        "x_max": 24.527,
+        "x_center": 19.732,
+        "y_min": 0.0,
+        "y_max": 7.13,
+        "y_center": 3.565,
+        "z_min": 34.12,
+        "z_max": 39.19,
+        "z_center": 36.655
+      },
+      "source_observation_count": 1,
+      "source_faces": [
+        {
+          "face": "front",
+          "world": {
+            "x_min": 14.937,
+            "x_max": 24.527,
+            "x_center": 19.732,
+            "y_min": 0.0,
+            "y_max": 7.13,
+            "y_center": 3.565,
+            "z_min": 34.12,
+            "z_max": 39.19,
+            "z_center": 36.655
+          }
+        }
+      ]
+    },
+    {
+      "productId": 61,
+      "sku": "4031973",
+      "layer": 5,
+      "faces": [
+        "back"
+      ],
+      "visible": true,
+      "inferred": false,
+      "dimensions": {
+        "length": 7.43,
+        "width": 9.87,
+        "height": 4.77
+      },
+      "bounds": {
+        "x_min": 15.849,
+        "x_max": 25.719,
+        "x_center": 20.784,
+        "y_min": 23.668,
+        "y_max": 31.098,
+        "y_center": 27.383,
+        "z_min": 34.12,
+        "z_max": 38.89,
+        "z_center": 36.505
+      },
+      "source_observation_count": 1,
+      "source_faces": [
+        {
+          "face": "back",
+          "world": {
+            "x_min": 15.849,
+            "x_max": 25.719,
+            "x_center": 20.784,
+            "y_min": 23.668,
+            "y_max": 31.098,
+            "y_center": 27.383,
+            "z_min": 34.12,
+            "z_max": 38.89,
+            "z_center": 36.505
+          }
+        }
+      ]
+    },
+    {
+      "productId": 62,
+      "sku": "4032389",
+      "layer": 5,
+      "faces": [
+        "back"
+      ],
+      "visible": true,
+      "inferred": false,
+      "dimensions": {
+        "length": 7.87,
+        "width": 10.61,
+        "height": 4.99
+      },
+      "bounds": {
+        "x_min": 7.87,
+        "x_max": 15.74,
+        "x_center": 11.805,
+        "y_min": 20.488,
+        "y_max": 31.098,
+        "y_center": 25.793,
+        "z_min": 34.12,
+        "z_max": 39.11,
+        "z_center": 36.615
+      },
+      "source_observation_count": 1,
+      "source_faces": [
+        {
+          "face": "back",
+          "world": {
+            "x_min": 7.87,
+            "x_max": 15.74,
+            "x_center": 11.805,
+            "y_min": 20.488,
+            "y_max": 31.098,
+            "y_center": 25.793,
+            "z_min": 34.12,
+            "z_max": 39.11,
+            "z_center": 36.615
+          }
+        }
+      ]
+    },
+    {
+      "productId": 6,
+      "sku": "4032031",
+      "layer": 6,
+      "faces": [
+        "left"
+      ],
+      "visible": true,
+      "inferred": false,
+      "dimensions": {
+        "length": 7.52,
+        "width": 14.75,
+        "height": 4.82
+      },
+      "bounds": {
+        "x_min": 0.0,
+        "x_max": 14.75,
+        "x_center": 7.375,
+        "y_min": 19.62,
+        "y_max": 27.14,
+        "y_center": 23.38,
+        "z_min": 42.61,
+        "z_max": 47.43,
+        "z_center": 45.02
+      },
+      "source_observation_count": 1,
+      "source_faces": [
+        {
+          "face": "left",
+          "world": {
+            "x_min": 0.0,
+            "x_max": 14.75,
+            "x_center": 7.375,
+            "y_min": 19.62,
+            "y_max": 27.14,
+            "y_center": 23.38,
+            "z_min": 42.61,
+            "z_max": 47.43,
+            "z_center": 45.02
+          }
+        }
+      ]
+    },
+    {
+      "productId": 7,
+      "sku": "4031521",
+      "layer": 6,
+      "faces": [
+        "left"
+      ],
+      "visible": true,
+      "inferred": false,
+      "dimensions": {
+        "length": 7.13,
+        "width": 9.59,
+        "height": 5.07
+      },
+      "bounds": {
+        "x_min": 0.0,
+        "x_max": 7.13,
+        "x_center": 3.565,
+        "y_min": 10.03,
+        "y_max": 19.62,
+        "y_center": 14.825,
+        "z_min": 42.61,
+        "z_max": 47.68,
+        "z_center": 45.145
+      },
+      "source_observation_count": 1,
+      "source_faces": [
+        {
+          "face": "left",
+          "world": {
+            "x_min": 0.0,
+            "x_max": 7.13,
+            "x_center": 3.565,
+            "y_min": 10.03,
+            "y_max": 19.62,
+            "y_center": 14.825,
+            "z_min": 42.61,
+            "z_max": 47.68,
+            "z_center": 45.145
+          }
+        }
+      ]
+    },
+    {
+      "productId": 15,
+      "sku": "4032143",
+      "layer": 6,
+      "faces": [
+        "front",
+        "left"
+      ],
+      "visible": true,
+      "inferred": false,
+      "dimensions": {
+        "length": 10.03,
+        "width": 14.22,
+        "height": 8.44
+      },
+      "bounds": {
+        "x_min": 0.0,
+        "x_max": 14.22,
+        "x_center": 7.11,
+        "y_min": 0.0,
+        "y_max": 10.03,
+        "y_center": 5.015,
+        "z_min": 42.61,
+        "z_max": 51.05,
+        "z_center": 46.83
+      },
+      "source_observation_count": 2,
+      "source_faces": [
+        {
+          "face": "front",
+          "world": {
+            "x_min": 0.0,
+            "x_max": 14.22,
+            "x_center": 7.11,
+            "y_min": 0.0,
+            "y_max": 10.03,
+            "y_center": 5.015,
+            "z_min": 42.61,
+            "z_max": 51.05,
+            "z_center": 46.83
+          }
+        },
+        {
+          "face": "left",
+          "world": {
+            "x_min": 0.0,
+            "x_max": 14.22,
+            "x_center": 7.11,
+            "y_min": 0.0,
+            "y_max": 10.03,
+            "y_center": 5.015,
+            "z_min": 42.61,
+            "z_max": 51.05,
+            "z_center": 46.83
+          }
+        }
+      ]
+    },
+    {
+      "productId": 23,
+      "sku": "4032031",
+      "layer": 6,
+      "faces": [
+        "back",
+        "left"
+      ],
+      "visible": true,
+      "inferred": false,
+      "dimensions": {
+        "length": 7.52,
+        "width": 14.75,
+        "height": 4.82
+      },
+      "bounds": {
+        "x_min": 0.0,
+        "x_max": 14.75,
+        "x_center": 7.375,
+        "y_min": 27.14,
+        "y_max": 34.66,
+        "y_center": 30.9,
+        "z_min": 42.61,
+        "z_max": 47.43,
+        "z_center": 45.02
+      },
+      "source_observation_count": 2,
+      "source_faces": [
+        {
+          "face": "back",
+          "world": {
+            "x_min": 0.0,
+            "x_max": 14.75,
+            "x_center": 7.375,
+            "y_min": 27.14,
+            "y_max": 34.66,
+            "y_center": 30.9,
+            "z_min": 42.61,
+            "z_max": 47.43,
+            "z_center": 45.02
+          }
+        },
+        {
+          "face": "left",
+          "world": {
+            "x_min": 0.0,
+            "x_max": 14.75,
+            "x_center": 7.375,
+            "y_min": 27.14,
+            "y_max": 34.66,
+            "y_center": 30.9,
+            "z_min": 42.61,
+            "z_max": 47.43,
+            "z_center": 45.02
+          }
+        }
+      ]
+    },
+    {
+      "productId": 32,
+      "sku": "4031613",
+      "layer": 6,
+      "faces": [
+        "right"
+      ],
+      "visible": true,
+      "inferred": false,
+      "dimensions": {
+        "length": 9.02,
+        "width": 13.53,
+        "height": 8.57
+      },
+      "bounds": {
+        "x_min": 24.095,
+        "x_max": 37.625,
+        "x_center": 30.86,
+        "y_min": 10.5,
+        "y_max": 19.52,
+        "y_center": 15.01,
+        "z_min": 42.61,
+        "z_max": 51.18,
+        "z_center": 46.895
+      },
+      "source_observation_count": 1,
+      "source_faces": [
+        {
+          "face": "right",
+          "world": {
+            "x_min": 24.095,
+            "x_max": 37.625,
+            "x_center": 30.86,
+            "y_min": 10.5,
+            "y_max": 19.52,
+            "y_center": 15.01,
+            "z_min": 42.61,
+            "z_max": 51.18,
+            "z_center": 46.895
+          }
+        }
+      ]
+    },
+    {
+      "productId": 38,
+      "sku": "4032227",
+      "layer": 6,
+      "faces": [
+        "back",
+        "right"
+      ],
+      "visible": true,
+      "inferred": false,
+      "dimensions": {
+        "length": 10.29,
+        "width": 14.72,
+        "height": 9.02
+      },
+      "bounds": {
+        "x_min": 22.905,
+        "x_max": 37.625,
+        "x_center": 30.265,
+        "y_min": 19.52,
+        "y_max": 29.81,
+        "y_center": 24.665,
+        "z_min": 42.61,
+        "z_max": 51.63,
+        "z_center": 47.12
+      },
+      "source_observation_count": 2,
+      "source_faces": [
+        {
+          "face": "back",
+          "world": {
+            "x_min": 22.905,
+            "x_max": 37.625,
+            "x_center": 30.265,
+            "y_min": 19.52,
+            "y_max": 29.81,
+            "y_center": 24.665,
+            "z_min": 42.61,
+            "z_max": 51.63,
+            "z_center": 47.12
+          }
+        },
+        {
+          "face": "right",
+          "world": {
+            "x_min": 22.905,
+            "x_max": 37.625,
+            "x_center": 30.265,
+            "y_min": 19.52,
+            "y_max": 29.81,
+            "y_center": 24.665,
+            "z_min": 42.61,
+            "z_max": 51.63,
+            "z_center": 47.12
+          }
+        }
+      ]
+    },
+    {
+      "productId": 44,
+      "sku": "100750",
+      "layer": 6,
+      "faces": [
+        "front",
+        "right"
+      ],
+      "visible": true,
+      "inferred": false,
+      "dimensions": {
+        "length": 15.5,
+        "width": 10.5,
+        "height": 10.0
+      },
+      "bounds": {
+        "x_min": 21.777,
+        "x_max": 37.277,
+        "x_center": 29.527,
+        "y_min": 0.0,
+        "y_max": 10.5,
+        "y_center": 5.25,
+        "z_min": 42.61,
+        "z_max": 52.61,
+        "z_center": 47.61
+      },
+      "source_observation_count": 2,
+      "source_faces": [
+        {
+          "face": "front",
+          "world": {
+            "x_min": 21.777,
+            "x_max": 37.277,
+            "x_center": 29.527,
+            "y_min": 0.0,
+            "y_max": 10.5,
+            "y_center": 5.25,
+            "z_min": 42.61,
+            "z_max": 52.61,
+            "z_center": 47.61
+          }
+        },
+        {
+          "face": "right",
+          "world": {
+            "x_min": 21.777,
+            "x_max": 37.277,
+            "x_center": 29.527,
+            "y_min": 0.0,
+            "y_max": 10.5,
+            "y_center": 5.25,
+            "z_min": 42.61,
+            "z_max": 52.61,
+            "z_center": 47.61
+          }
+        }
+      ]
+    },
+    {
+      "productId": 52,
+      "sku": "4035371",
+      "layer": 6,
+      "faces": [
+        "front"
+      ],
+      "visible": true,
+      "inferred": false,
+      "dimensions": {
+        "length": 7.41,
+        "width": 12.29,
+        "height": 9.06
+      },
+      "bounds": {
+        "x_min": 14.22,
+        "x_max": 21.63,
+        "x_center": 17.925,
+        "y_min": 0.0,
+        "y_max": 12.29,
+        "y_center": 6.145,
+        "z_min": 42.61,
+        "z_max": 51.67,
+        "z_center": 47.14
+      },
+      "source_observation_count": 1,
+      "source_faces": [
+        {
+          "face": "front",
+          "world": {
+            "x_min": 14.22,
+            "x_max": 21.63,
+            "x_center": 17.925,
+            "y_min": 0.0,
+            "y_max": 12.29,
+            "y_center": 6.145,
+            "z_min": 42.61,
+            "z_max": 51.67,
+            "z_center": 47.14
+          }
+        }
+      ]
+    },
+    {
+      "productId": 63,
+      "sku": "4035371",
+      "layer": 6,
+      "faces": [
+        "back"
+      ],
+      "visible": true,
+      "inferred": false,
+      "dimensions": {
+        "length": 7.41,
+        "width": 12.29,
+        "height": 9.06
+      },
+      "bounds": {
+        "x_min": 14.799,
+        "x_max": 22.209,
+        "x_center": 18.504,
+        "y_min": 22.37,
+        "y_max": 34.66,
+        "y_center": 28.515,
+        "z_min": 42.61,
+        "z_max": 51.67,
+        "z_center": 47.14
+      },
+      "source_observation_count": 1,
+      "source_faces": [
+        {
+          "face": "back",
+          "world": {
+            "x_min": 14.799,
+            "x_max": 22.209,
+            "x_center": 18.504,
+            "y_min": 22.37,
+            "y_max": 34.66,
+            "y_center": 28.515,
+            "z_min": 42.61,
+            "z_max": 51.67,
+            "z_center": 47.14
+          }
+        }
+      ]
+    },
+    {
+      "productId": 8,
+      "sku": "4032143",
+      "layer": 7,
+      "faces": [
+        "left"
+      ],
+      "visible": true,
+      "inferred": false,
+      "dimensions": {
+        "length": 10.03,
+        "width": 14.22,
+        "height": 8.44
+      },
+      "bounds": {
+        "x_min": 0.0,
+        "x_max": 14.22,
+        "x_center": 7.11,
+        "y_min": 9.54,
+        "y_max": 19.57,
+        "y_center": 14.555,
+        "z_min": 52.61,
+        "z_max": 61.05,
+        "z_center": 56.83
+      },
+      "source_observation_count": 1,
+      "source_faces": [
+        {
+          "face": "left",
+          "world": {
+            "x_min": 0.0,
+            "x_max": 14.22,
+            "x_center": 7.11,
+            "y_min": 9.54,
+            "y_max": 19.57,
+            "y_center": 14.555,
+            "z_min": 52.61,
+            "z_max": 61.05,
+            "z_center": 56.83
+          }
+        }
+      ]
+    },
+    {
+      "productId": 16,
+      "sku": "4031936",
+      "layer": 7,
+      "faces": [
+        "front",
+        "left"
+      ],
+      "visible": true,
+      "inferred": false,
+      "dimensions": {
+        "length": 9.54,
+        "width": 13.97,
+        "height": 8.57
+      },
+      "bounds": {
+        "x_min": 0.0,
+        "x_max": 13.97,
+        "x_center": 6.985,
+        "y_min": 0.0,
+        "y_max": 9.54,
+        "y_center": 4.77,
+        "z_min": 52.61,
+        "z_max": 61.18,
+        "z_center": 56.895
+      },
+      "source_observation_count": 2,
+      "source_faces": [
+        {
+          "face": "front",
+          "world": {
+            "x_min": 0.0,
+            "x_max": 13.97,
+            "x_center": 6.985,
+            "y_min": 0.0,
+            "y_max": 9.54,
+            "y_center": 4.77,
+            "z_min": 52.61,
+            "z_max": 61.18,
+            "z_center": 56.895
+          }
+        },
+        {
+          "face": "left",
+          "world": {
+            "x_min": 0.0,
+            "x_max": 13.97,
+            "x_center": 6.985,
+            "y_min": 0.0,
+            "y_max": 9.54,
+            "y_center": 4.77,
+            "z_min": 52.61,
+            "z_max": 61.18,
+            "z_center": 56.895
+          }
+        }
+      ]
+    },
+    {
+      "productId": 24,
+      "sku": "4032143",
+      "layer": 7,
+      "faces": [
+        "back",
+        "left"
+      ],
+      "visible": true,
+      "inferred": false,
+      "dimensions": {
+        "length": 10.03,
+        "width": 14.22,
+        "height": 8.44
+      },
+      "bounds": {
+        "x_min": 0.0,
+        "x_max": 14.22,
+        "x_center": 7.11,
+        "y_min": 19.57,
+        "y_max": 29.6,
+        "y_center": 24.585,
+        "z_min": 52.61,
+        "z_max": 61.05,
+        "z_center": 56.83
+      },
+      "source_observation_count": 2,
+      "source_faces": [
+        {
+          "face": "back",
+          "world": {
+            "x_min": 0.0,
+            "x_max": 14.22,
+            "x_center": 7.11,
+            "y_min": 19.57,
+            "y_max": 29.6,
+            "y_center": 24.585,
+            "z_min": 52.61,
+            "z_max": 61.05,
+            "z_center": 56.83
+          }
+        },
+        {
+          "face": "left",
+          "world": {
+            "x_min": 0.0,
+            "x_max": 14.22,
+            "x_center": 7.11,
+            "y_min": 19.57,
+            "y_max": 29.6,
+            "y_center": 24.585,
+            "z_min": 52.61,
+            "z_max": 61.05,
+            "z_center": 56.83
+          }
+        }
+      ]
+    },
+    {
+      "productId": 53,
+      "sku": "4031936",
+      "layer": 7,
+      "faces": [
+        "front"
+      ],
+      "visible": true,
+      "inferred": false,
+      "dimensions": {
+        "length": 9.54,
+        "width": 13.97,
+        "height": 8.57
+      },
+      "bounds": {
+        "x_min": 13.97,
+        "x_max": 23.51,
+        "x_center": 18.74,
+        "y_min": 0.0,
+        "y_max": 13.97,
+        "y_center": 6.985,
+        "z_min": 52.61,
+        "z_max": 61.18,
+        "z_center": 56.895
+      },
+      "source_observation_count": 1,
+      "source_faces": [
+        {
+          "face": "front",
+          "world": {
+            "x_min": 13.97,
+            "x_max": 23.51,
+            "x_center": 18.74,
+            "y_min": 0.0,
+            "y_max": 13.97,
+            "y_center": 6.985,
+            "z_min": 52.61,
+            "z_max": 61.18,
+            "z_center": 56.895
+          }
+        }
+      ]
+    },
+    {
+      "productId": 64,
+      "sku": "4031593",
+      "layer": 7,
+      "faces": [
+        "back"
+      ],
+      "visible": true,
+      "inferred": false,
+      "dimensions": {
+        "length": 9.53,
+        "width": 13.81,
+        "height": 8.49
+      },
+      "bounds": {
+        "x_min": 14.5,
+        "x_max": 24.03,
+        "x_center": 19.265,
+        "y_min": 15.79,
+        "y_max": 29.6,
+        "y_center": 22.695,
+        "z_min": 52.61,
+        "z_max": 61.1,
+        "z_center": 56.855
+      },
+      "source_observation_count": 1,
+      "source_faces": [
+        {
+          "face": "back",
+          "world": {
+            "x_min": 14.5,
+            "x_max": 24.03,
+            "x_center": 19.265,
+            "y_min": 15.79,
+            "y_max": 29.6,
+            "y_center": 22.695,
+            "z_min": 52.61,
+            "z_max": 61.1,
+            "z_center": 56.855
+          }
+        }
+      ]
+    },
+    {
+      "productId": 9,
+      "sku": "4031593",
+      "layer": 8,
+      "faces": [
+        "left"
+      ],
+      "visible": true,
+      "inferred": false,
+      "dimensions": {
+        "length": 9.53,
+        "width": 13.81,
+        "height": 8.49
+      },
+      "bounds": {
+        "x_min": 0.0,
+        "x_max": 13.81,
+        "x_center": 6.905,
+        "y_min": 9.53,
+        "y_max": 19.06,
+        "y_center": 14.295,
+        "z_min": 61.18,
+        "z_max": 69.67,
+        "z_center": 65.425
+      },
+      "source_observation_count": 1,
+      "source_faces": [
+        {
+          "face": "left",
+          "world": {
+            "x_min": 0.0,
+            "x_max": 13.81,
+            "x_center": 6.905,
+            "y_min": 9.53,
+            "y_max": 19.06,
+            "y_center": 14.295,
+            "z_min": 61.18,
+            "z_max": 69.67,
+            "z_center": 65.425
+          }
+        }
+      ]
+    },
+    {
+      "productId": 17,
+      "sku": "4031593",
+      "layer": 8,
+      "faces": [
+        "front",
+        "left"
+      ],
+      "visible": true,
+      "inferred": false,
+      "dimensions": {
+        "length": 9.53,
+        "width": 13.81,
+        "height": 8.49
+      },
+      "bounds": {
+        "x_min": 0.0,
+        "x_max": 13.81,
+        "x_center": 6.905,
+        "y_min": 0.0,
+        "y_max": 9.53,
+        "y_center": 4.765,
+        "z_min": 61.18,
+        "z_max": 69.67,
+        "z_center": 65.425
+      },
+      "source_observation_count": 2,
+      "source_faces": [
+        {
+          "face": "front",
+          "world": {
+            "x_min": 0.0,
+            "x_max": 13.81,
+            "x_center": 6.905,
+            "y_min": 0.0,
+            "y_max": 9.53,
+            "y_center": 4.765,
+            "z_min": 61.18,
+            "z_max": 69.67,
+            "z_center": 65.425
+          }
+        },
+        {
+          "face": "left",
+          "world": {
+            "x_min": 0.0,
+            "x_max": 13.81,
+            "x_center": 6.905,
+            "y_min": 0.0,
+            "y_max": 9.53,
+            "y_center": 4.765,
+            "z_min": 61.18,
+            "z_max": 69.67,
+            "z_center": 65.425
+          }
+        }
+      ]
+    },
+    {
+      "productId": 25,
+      "sku": "4031691",
+      "layer": 8,
+      "faces": [
+        "back",
+        "left"
+      ],
+      "visible": true,
+      "inferred": false,
+      "dimensions": {
+        "length": 10.11,
+        "width": 14.12,
+        "height": 8.56
+      },
+      "bounds": {
+        "x_min": 0.0,
+        "x_max": 14.12,
+        "x_center": 7.06,
+        "y_min": 19.06,
+        "y_max": 29.17,
+        "y_center": 24.115,
+        "z_min": 61.18,
+        "z_max": 69.74,
+        "z_center": 65.46
+      },
+      "source_observation_count": 2,
+      "source_faces": [
+        {
+          "face": "back",
+          "world": {
+            "x_min": 0.0,
+            "x_max": 14.12,
+            "x_center": 7.06,
+            "y_min": 19.06,
+            "y_max": 29.17,
+            "y_center": 24.115,
+            "z_min": 61.18,
+            "z_max": 69.74,
+            "z_center": 65.46
+          }
+        },
+        {
+          "face": "left",
+          "world": {
+            "x_min": 0.0,
+            "x_max": 14.12,
+            "x_center": 7.06,
+            "y_min": 19.06,
+            "y_max": 29.17,
+            "y_center": 24.115,
+            "z_min": 61.18,
+            "z_max": 69.74,
+            "z_center": 65.46
+          }
+        }
+      ]
+    },
+    {
+      "productId": 54,
+      "sku": "4031613",
+      "layer": 8,
+      "faces": [
+        "front"
+      ],
+      "visible": true,
+      "inferred": false,
+      "dimensions": {
+        "length": 9.02,
+        "width": 13.53,
+        "height": 8.57
+      },
+      "bounds": {
+        "x_min": 13.81,
+        "x_max": 22.83,
+        "x_center": 18.32,
+        "y_min": 0.0,
+        "y_max": 13.53,
+        "y_center": 6.765,
+        "z_min": 61.18,
+        "z_max": 69.75,
+        "z_center": 65.465
+      },
+      "source_observation_count": 1,
+      "source_faces": [
+        {
+          "face": "front",
+          "world": {
+            "x_min": 13.81,
+            "x_max": 22.83,
+            "x_center": 18.32,
+            "y_min": 0.0,
+            "y_max": 13.53,
+            "y_center": 6.765,
+            "z_min": 61.18,
+            "z_max": 69.75,
+            "z_center": 65.465
+          }
+        }
+      ]
+    },
+    {
+      "productId": 65,
+      "sku": "4031613",
+      "layer": 8,
+      "faces": [
+        "back"
+      ],
+      "visible": true,
+      "inferred": false,
+      "dimensions": {
+        "length": 9.02,
+        "width": 13.53,
+        "height": 8.57
+      },
+      "bounds": {
+        "x_min": 14.12,
+        "x_max": 23.14,
+        "x_center": 18.63,
+        "y_min": 15.64,
+        "y_max": 29.17,
+        "y_center": 22.405,
+        "z_min": 61.18,
+        "z_max": 69.75,
+        "z_center": 65.465
+      },
+      "source_observation_count": 1,
+      "source_faces": [
+        {
+          "face": "back",
+          "world": {
+            "x_min": 14.12,
+            "x_max": 23.14,
+            "x_center": 18.63,
+            "y_min": 15.64,
+            "y_max": 29.17,
+            "y_center": 22.405,
+            "z_min": 61.18,
+            "z_max": 69.75,
+            "z_center": 65.465
+          }
+        }
+      ]
+    },
+    {
+      "productId": 26,
+      "sku": "4031613",
+      "layer": 9,
+      "faces": [
+        "left"
+      ],
+      "visible": true,
+      "inferred": false,
+      "dimensions": {
+        "length": 9.02,
+        "width": 13.53,
+        "height": 8.57
+      },
+      "bounds": {
+        "x_min": 0.0,
+        "x_max": 13.53,
+        "x_center": 6.765,
+        "y_min": 0.0,
+        "y_max": 9.02,
+        "y_center": 4.51,
+        "z_min": 69.75,
+        "z_max": 78.32,
+        "z_center": 74.035
+      },
+      "source_observation_count": 1,
+      "source_faces": [
+        {
+          "face": "left",
+          "world": {
+            "x_min": 0.0,
+            "x_max": 13.53,
+            "x_center": 6.765,
+            "y_min": 0.0,
+            "y_max": 9.02,
+            "y_center": 4.51,
+            "z_min": 69.75,
+            "z_max": 78.32,
+            "z_center": 74.035
+          }
+        }
+      ]
+    }
+  ],
+  "statistics": {
+    "layer_count": 9,
+    "visible_carton_count": 65,
+    "source_observation_count": 93,
+    "stitched_corner_count": 28
+  }
+}

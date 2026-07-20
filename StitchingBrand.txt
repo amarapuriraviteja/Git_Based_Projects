@@ -1,0 +1,103 @@
+Left End Products:
+01   24_12_OZ_GLASS_BOTTLE         MODELO_ESPECIAL     080660957760        100675              	MB	
+02   24_12_OZ_GLASS_BOTTLE         MODELO_ESPECIAL     080660957760        100675              	M	
+03   2_12_12_OZ_CAN                LITE                034100576363        4032308             	M	
+04   2_12_12_OZ_CAN                LITE                034100576363        4032308             	M	
+05   24_12_OZ_CAN                  WHITE_CLAW_VARIETY  635985100249        402619              	M	
+06   18_12_OZ_CAN                  LITE                034100573409        4032031             	M	
+07   2_12_12_OZ_CAN                COORS_BANQUET       071990000479        4031521             	M	
+08   2_12_12_OZ_GLASS_BOTTLE       HIGH_LIFE           034100015091        4032143             	M	
+09   2_12_12_OZ_GLASS_BOTTLE       HEINEKEN            072890000163        4031593             	M	
+10   24_12_OZ_GLASS_BOTTLE         MODELO_ESPECIAL     080660957760        100675              	RB	
+11   24_12_OZ_GLASS_BOTTLE         MODELO_ESPECIAL     080660957760        100675              	R	
+12   2_12_12_OZ_CAN                LITE                034100576363        4032308             	R	
+13   2_12_12_OZ_CAN                LITE                034100576363        4032308             	R	
+14   24_12_OZ_CAN                  WHITE_CLAW_VARIETY  635985100249        402619              	R	
+15   2_12_12_OZ_GLASS_BOTTLE       HIGH_LIFE           034100015091        4032143             	R	
+16   2_12_12_OZ_GLASS_BOTTLE       YNG_LAGER           089924278962        4031936             	R	
+17   2_12_12_OZ_GLASS_BOTTLE       HEINEKEN            072890000163        4031593             	RT	
+18   24_12_OZ_GLASS_BOTTLE         MODELO_ESPECIAL     080660957760        100675              	LB	
+19   24_12_OZ_GLASS_BOTTLE         MODELO_ESPECIAL     080660957760        100675              	L	
+20   2_12_12_OZ_CAN                TW_TEA_MIX          087692003786        4032544             	L	
+21   2_12_12_OZ_CAN                TW_TEA_MIX          087692003786        4032544             	L	
+22   2_12_12_OZ_CAN                TW_HALF_HALF        087692751342        4032389             	L	
+23   18_12_OZ_CAN                  LITE                034100573409        4032031             	L	
+24   2_12_12_OZ_GLASS_BOTTLE       HIGH_LIFE           034100015091        4032143             	L	
+25   2_12_12_OZ_GLASS_BOTTLE       DOS_EQUIS_LAGER     072311230124        4031691             	L	
+26   24_12_OZ_GLASS_BOTTLE         YNG_LAGER           089924410034        4031613             	LT	
+
+Right End Products:
+27   30_12_OZ                      HIGH_LIFE           034100013417        4035371             	M	
+28   30_12_OZ                      HIGH_LIFE           034100013417        4035371             	M	
+29   30_12_OZ                      HIGH_LIFE           034100013417        4035371             	M	
+30   30_12_OZ                      HIGH_LIFE           034100013417        4035371             	M	
+31   2_12_12_OZ_GLASS_BOTTLE       HEINEKEN            072890000163        4031593             	M	
+32   24_12_OZ_GLASS_BOTTLE         YNG_LAGER           089924410034        4031613             	MT	
+33   24_12_OZ_GLASS_BOTTLE         MODELO_ESPECIAL     080660957760        100675              	RB	
+34   24_12_OZ_GLASS_BOTTLE         MODELO_ESPECIAL     080660957760        100675              	R	
+35   30_12_OZ                      HIGH_LIFE           034100013417        4035371             	R	
+36   30_12_OZ                      HIGH_LIFE           034100013417        4035371             	R	
+37   2_12_12_OZ_GLASS_BOTTLE       HEINEKEN            072890000163        4031593             	R	
+38   4_6_12_OZ_GLASS_BOTTLE        HIGH_LIFE           034100015053        4032227             	RT	
+39   24_12_OZ_GLASS_BOTTLE         MODELO_ESPECIAL     080660957760        100675              	LB	
+40   24_12_OZ_GLASS_BOTTLE         MODELO_ESPECIAL     080660957760        100675              	L	
+41   30_12_OZ                      HIGH_LIFE           034100013417        4035371             	L	
+42   30_12_OZ                      HIGH_LIFE           034100013417        4035371             	L	
+43   2_12_12_OZ_GLASS_BOTTLE       HIGH_LIFE           034100015091        4032143             	L	
+44   2_12_12_OZ_GLASS_BOTTLE       CORONA_PREMIER      033544950425        100750              	LT	
+
+Front Face Products: 
+10   24_12_OZ_GLASS_BOTTLE         MODELO_ESPECIAL     080660957760        100675              	LB	
+11   24_12_OZ_GLASS_BOTTLE         MODELO_ESPECIAL     080660957760        100675              	L	
+12   2_12_12_OZ_CAN                LITE                034100576363        4032308             	L	
+13   2_12_12_OZ_CAN                LITE                034100576363        4032308             	L	
+14   24_12_OZ_CAN                  WHITE_CLAW_VARIETY  635985100249        402619              	L	
+15   2_12_12_OZ_GLASS_BOTTLE       HIGH_LIFE           034100015091        4032143             	L	
+16   2_12_12_OZ_GLASS_BOTTLE       YNG_LAGER           089924278962        4031936             	L	
+17   2_12_12_OZ_GLASS_BOTTLE       HEINEKEN            072890000163        4031593             	LT	
+39   24_12_OZ_GLASS_BOTTLE         MODELO_ESPECIAL     080660957760        100675              	RB	
+40   24_12_OZ_GLASS_BOTTLE         MODELO_ESPECIAL     080660957760        100675              	R	
+41   30_12_OZ                      HIGH_LIFE           034100013417        4035371             	R	
+42   30_12_OZ                      HIGH_LIFE           034100013417        4035371             	R	
+43   2_12_12_OZ_GLASS_BOTTLE       HIGH_LIFE           034100015091        4032143             	R	
+44   2_12_12_OZ_GLASS_BOTTLE       CORONA_PREMIER      033544950425        100750              	RT	
+45   24_12_OZ_GLASS_BOTTLE         MODELO_ESPECIAL     080660957760        100675              	MB	
+46   24_12_OZ_GLASS_BOTTLE         MODELO_ESPECIAL     080660957760        100675              	M	
+47   2_12_12_OZ_CAN                COORS_LIGHT         071990000486        4031573             	M	
+48   2_12_12_OZ_CAN                LITE                034100576363        4032308             	M	
+49   2_12_12_OZ_CAN                LITE                034100576363        4032308             	M	
+50   2_12_12_OZ_CAN                COORS_LIGHT         071990000486        4031573             	M	
+51   2_12_12_OZ_CAN                COORS_BANQUET       071990000479        4031521             	M	
+52   30_12_OZ                      HIGH_LIFE           034100013417        4035371             	M	
+53   2_12_12_OZ_GLASS_BOTTLE       YNG_LAGER           089924278962        4031936             	M	
+54   24_12_OZ_GLASS_BOTTLE         YNG_LAGER           089924410034        4031613             	MT	
+
+Back Face Products: 
+18   24_12_OZ_GLASS_BOTTLE         MODELO_ESPECIAL     080660957760        100675              	RB	
+19   24_12_OZ_GLASS_BOTTLE         MODELO_ESPECIAL     080660957760        100675              	R	
+20   2_12_12_OZ_CAN                TW_TEA_MIX          087692003786        4032544             	R	
+21   2_12_12_OZ_CAN                TW_TEA_MIX          087692003786        4032544             	R	
+22   2_12_12_OZ_CAN                TW_HALF_HALF        087692751342        4032389             	R	
+23   18_12_OZ_CAN                  LITE                034100573409        4032031             	R	
+24   2_12_12_OZ_GLASS_BOTTLE       HIGH_LIFE           034100015091        4032143             	R	
+25   2_12_12_OZ_GLASS_BOTTLE       DOS_EQUIS_LAGER     072311230124        4031691             	RT	
+33   24_12_OZ_GLASS_BOTTLE         MODELO_ESPECIAL     080660957760        100675              	LB	
+34   24_12_OZ_GLASS_BOTTLE         MODELO_ESPECIAL     080660957760        100675              	L	
+35   30_12_OZ                      HIGH_LIFE           034100013417        4035371             	L	
+36   30_12_OZ                      HIGH_LIFE           034100013417        4035371             	L	
+37   2_12_12_OZ_GLASS_BOTTLE       HEINEKEN            072890000163        4031593             	L	
+38   4_6_12_OZ_GLASS_BOTTLE        HIGH_LIFE           034100015053        4032227             	LT	
+55   24_12_OZ_GLASS_BOTTLE         MODELO_ESPECIAL     080660957760        100675              	MB	
+56   24_12_OZ_GLASS_BOTTLE         MODELO_ESPECIAL     080660957760        100675              	M	
+57   2_12_12_OZ_CAN                COORS_LIGHT         071990000486        4031573             	M	
+58   2_12_12_OZ_CAN                TW_TEA_MIX          087692003786        4032544             	M	
+59   2_12_12_OZ_CAN                HIGH_LIFE           034100016364        4031973             	M	
+60   2_12_12_OZ_CAN                TW_TEA_MIX          087692003786        4032544             	M	
+61   2_12_12_OZ_CAN                HIGH_LIFE           034100016364        4031973             	M	
+62   2_12_12_OZ_CAN                TW_HALF_HALF        087692751342        4032389             	M	
+63   30_12_OZ                      HIGH_LIFE           034100013417        4035371             	M	
+64   2_12_12_OZ_GLASS_BOTTLE       HEINEKEN            072890000163        4031593             	M	
+65   24_12_OZ_GLASS_BOTTLE         YNG_LAGER           089924410034        4031613             	MT	
+
+Total Products on Pallet: 65
+Product was removed after stitching because both sides were holes.

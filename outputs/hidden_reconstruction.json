@@ -1,0 +1,122 @@
+{
+  "coordinate_system": {
+    "name": "pallet_world",
+    "units": "inches",
+    "axes": {
+      "x": "left_to_right_from_front",
+      "y": "front_to_back",
+      "z": "up_from_pallet_base"
+    },
+    "unknown_coordinate_value": null
+  },
+  "layers": [
+    {
+      "id": 1,
+      "z_min": 0.0,
+      "z_max": 8.0,
+      "height": 8.0,
+      "x_extent": 41.89,
+      "y_extent": 36.026,
+      "occupied_area": 1491.0,
+      "residual_area": 18.129,
+      "hidden_placement_count": 0
+    },
+    {
+      "id": 2,
+      "z_min": 8.0,
+      "z_max": 16.0,
+      "height": 8.0,
+      "x_extent": 41.862,
+      "y_extent": 36.025,
+      "occupied_area": 1491.0,
+      "residual_area": 17.079,
+      "hidden_placement_count": 0
+    },
+    {
+      "id": 3,
+      "z_min": 16.0,
+      "z_max": 25.06,
+      "height": 9.06,
+      "x_extent": 39.845,
+      "y_extent": 33.368,
+      "occupied_area": 924.522,
+      "residual_area": 405.026,
+      "hidden_placement_count": 0
+    },
+    {
+      "id": 4,
+      "z_min": 25.06,
+      "z_max": 34.12,
+      "height": 9.06,
+      "x_extent": 38.727,
+      "y_extent": 35.343,
+      "occupied_area": 931.092,
+      "residual_area": 437.636,
+      "hidden_placement_count": 0
+    },
+    {
+      "id": 5,
+      "z_min": 34.12,
+      "z_max": 42.61,
+      "height": 8.49,
+      "x_extent": 39.529,
+      "y_extent": 31.098,
+      "occupied_area": 967.541,
+      "residual_area": 261.732,
+      "hidden_placement_count": 0
+    },
+    {
+      "id": 6,
+      "z_min": 42.61,
+      "z_max": 52.61,
+      "height": 10.0,
+      "x_extent": 37.625,
+      "y_extent": 34.66,
+      "occupied_area": 1051.24,
+      "residual_area": 252.842,
+      "hidden_placement_count": 0
+    },
+    {
+      "id": 7,
+      "z_min": 52.61,
+      "z_max": 61.18,
+      "height": 8.57,
+      "x_extent": 24.03,
+      "y_extent": 29.6,
+      "occupied_area": 683.41,
+      "residual_area": 27.878,
+      "hidden_placement_count": 0
+    },
+    {
+      "id": 8,
+      "z_min": 61.18,
+      "z_max": 69.75,
+      "height": 8.57,
+      "x_extent": 23.14,
+      "y_extent": 29.17,
+      "occupied_area": 650.053,
+      "residual_area": 24.941,
+      "hidden_placement_count": 0
+    },
+    {
+      "id": 9,
+      "z_min": 69.75,
+      "z_max": 78.32,
+      "height": 8.57,
+      "x_extent": 0.0,
+      "y_extent": 9.02,
+      "occupied_area": 0,
+      "residual_area": 0.0,
+      "hidden_placement_count": 0
+    }
+  ],
+  "placements": [],
+  "statistics": {
+    "hidden_carton_count": 0,
+    "layers_with_hidden_cartons": 0,
+    "spanning_carton_count": 0,
+    "mean_confidence": null,
+    "total_missing_declared": 9,
+    "still_missing": 9
+  }
+}

@@ -1,0 +1,28 @@
+COORS 2/12/12 CN
+4031521
+Expected: 2.0
+Detected: 1.0
+Hidden By Stitching: 0
+Hidden By Heuristics: 0
+
+COORS LIGHT 2/12/12 CN
+4031573
+Expected: 3.0
+Detected: 1.5
+Hidden By Stitching: 0
+Hidden By Heuristics: 0
+
+HIGH LIFE 2/12/12 CN
+4031973
+Expected: 2.0
+Detected: 1.0
+Hidden By Stitching: 0
+Hidden By Heuristics: 0
+
+MILLER LITE 2/12/12 CN-1
+4032308
+Expected: 4.0
+Detected: 3.0
+Hidden By Stitching: 0
+Hidden By Heuristics: 0
+

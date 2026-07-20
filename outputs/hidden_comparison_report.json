@@ -1,0 +1,146 @@
+{
+  "rows": [
+    {
+      "sku": "100675",
+      "manifest_quantity": 14,
+      "visible_count": 14,
+      "hidden_count": 0,
+      "still_missing": 0,
+      "resolved": true
+    },
+    {
+      "sku": "100750",
+      "manifest_quantity": 1,
+      "visible_count": 1,
+      "hidden_count": 0,
+      "still_missing": 0,
+      "resolved": true
+    },
+    {
+      "sku": "402619",
+      "manifest_quantity": 2,
+      "visible_count": 2,
+      "hidden_count": 0,
+      "still_missing": 0,
+      "resolved": true
+    },
+    {
+      "sku": "4031521",
+      "manifest_quantity": 4,
+      "visible_count": 2,
+      "hidden_count": 0,
+      "still_missing": 2,
+      "resolved": false
+    },
+    {
+      "sku": "4031573",
+      "manifest_quantity": 6,
+      "visible_count": 3,
+      "hidden_count": 0,
+      "still_missing": 3,
+      "resolved": false
+    },
+    {
+      "sku": "4031593",
+      "manifest_quantity": 5,
+      "visible_count": 5,
+      "hidden_count": 0,
+      "still_missing": 0,
+      "resolved": true
+    },
+    {
+      "sku": "4031613",
+      "manifest_quantity": 4,
+      "visible_count": 4,
+      "hidden_count": 0,
+      "still_missing": 0,
+      "resolved": true
+    },
+    {
+      "sku": "4031691",
+      "manifest_quantity": 1,
+      "visible_count": 1,
+      "hidden_count": 0,
+      "still_missing": 0,
+      "resolved": true
+    },
+    {
+      "sku": "4031936",
+      "manifest_quantity": 2,
+      "visible_count": 2,
+      "hidden_count": 0,
+      "still_missing": 0,
+      "resolved": true
+    },
+    {
+      "sku": "4031973",
+      "manifest_quantity": 4,
+      "visible_count": 2,
+      "hidden_count": 0,
+      "still_missing": 2,
+      "resolved": false
+    },
+    {
+      "sku": "4032031",
+      "manifest_quantity": 2,
+      "visible_count": 2,
+      "hidden_count": 0,
+      "still_missing": 0,
+      "resolved": true
+    },
+    {
+      "sku": "4032143",
+      "manifest_quantity": 4,
+      "visible_count": 4,
+      "hidden_count": 0,
+      "still_missing": 0,
+      "resolved": true
+    },
+    {
+      "sku": "4032227",
+      "manifest_quantity": 1,
+      "visible_count": 1,
+      "hidden_count": 0,
+      "still_missing": 0,
+      "resolved": true
+    },
+    {
+      "sku": "4032308",
+      "manifest_quantity": 8,
+      "visible_count": 6,
+      "hidden_count": 0,
+      "still_missing": 2,
+      "resolved": false
+    },
+    {
+      "sku": "4032389",
+      "manifest_quantity": 2,
+      "visible_count": 2,
+      "hidden_count": 0,
+      "still_missing": 0,
+      "resolved": true
+    },
+    {
+      "sku": "4032544",
+      "manifest_quantity": 4,
+      "visible_count": 4,
+      "hidden_count": 0,
+      "still_missing": 0,
+      "resolved": true
+    },
+    {
+      "sku": "4035371",
+      "manifest_quantity": 10,
+      "visible_count": 10,
+      "hidden_count": 0,
+      "still_missing": 0,
+      "resolved": true
+    }
+  ],
+  "totals": {
+    "manifest_quantity": 74,
+    "visible_count": 65,
+    "hidden_count": 0,
+    "still_missing": 9
+  }
+}

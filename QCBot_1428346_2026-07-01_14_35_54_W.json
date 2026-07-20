@@ -1,0 +1,745 @@
+{
+    "front": {
+        "100675": [
+            {
+                "productId": 10,
+                "xMin": 85,
+                "yMin": 774,
+                "xMax": 309,
+                "yMax": 891
+            },
+            {
+                "productId": 39,
+                "xMin": 457,
+                "yMin": 770,
+                "xMax": 618,
+                "yMax": 883
+            },
+            {
+                "productId": 45,
+                "xMin": 309,
+                "yMin": 771,
+                "xMax": 458,
+                "yMax": 881
+            },
+            {
+                "productId": 11,
+                "xMin": 78,
+                "yMin": 672,
+                "xMax": 304,
+                "yMax": 775
+            },
+            {
+                "productId": 46,
+                "xMin": 303,
+                "yMin": 673,
+                "xMax": 456,
+                "yMax": 772
+            },
+            {
+                "productId": 40,
+                "xMin": 455,
+                "yMin": 670,
+                "xMax": 614,
+                "yMax": 771
+            }
+        ],
+        "4031573": [
+            {
+                "productId": 47,
+                "xMin": 299,
+                "yMin": 602,
+                "xMax": 424,
+                "yMax": 673
+            },
+            {
+                "productId": 50,
+                "xMin": 283,
+                "yMin": 535,
+                "xMax": 413,
+                "yMax": 603
+            }
+        ],
+        "4032308": [
+            {
+                "productId": 12,
+                "xMin": 84,
+                "yMin": 612,
+                "xMax": 180,
+                "yMax": 673
+            },
+            {
+                "productId": 48,
+                "xMin": 180,
+                "yMin": 609,
+                "xMax": 280,
+                "yMax": 672
+            },
+            {
+                "productId": 13,
+                "xMin": 73,
+                "yMin": 549,
+                "xMax": 173,
+                "yMax": 612
+            },
+            {
+                "productId": 49,
+                "xMin": 174,
+                "yMin": 547,
+                "xMax": 279,
+                "yMax": 610
+            }
+        ],
+        "4035371": [
+            {
+                "productId": 41,
+                "xMin": 423,
+                "yMin": 544,
+                "xMax": 602,
+                "yMax": 672
+            },
+            {
+                "productId": 42,
+                "xMin": 411,
+                "yMin": 420,
+                "xMax": 591,
+                "yMax": 545
+            },
+            {
+                "productId": 52,
+                "xMin": 279,
+                "yMin": 349,
+                "xMax": 384,
+                "yMax": 470
+            }
+        ],
+        "402619": [
+            {
+                "productId": 14,
+                "xMin": 77,
+                "yMin": 467,
+                "xMax": 249,
+                "yMax": 549
+            }
+        ],
+        "4031521": [
+            {
+                "productId": 51,
+                "xMin": 266,
+                "yMin": 468,
+                "xMax": 401,
+                "yMax": 537
+            }
+        ],
+        "4032143": [
+            {
+                "productId": 15,
+                "xMin": 84,
+                "yMin": 352,
+                "xMax": 280,
+                "yMax": 468
+            },
+            {
+                "productId": 43,
+                "xMin": 384,
+                "yMin": 304,
+                "xMax": 579,
+                "yMax": 421
+            }
+        ],
+        "4031936": [
+            {
+                "productId": 16,
+                "xMin": 79,
+                "yMin": 237,
+                "xMax": 265,
+                "yMax": 354
+            },
+            {
+                "productId": 53,
+                "xMin": 264,
+                "yMin": 237,
+                "xMax": 385,
+                "yMax": 349
+            }
+        ],
+        "100750": [
+            {
+                "productId": 44,
+                "xMin": 386,
+                "yMin": 170,
+                "xMax": 590,
+                "yMax": 305
+            }
+        ],
+        "4031593": [
+            {
+                "productId": 17,
+                "xMin": 85,
+                "yMin": 120,
+                "xMax": 269,
+                "yMax": 238
+            }
+        ],
+        "4031613": [
+            {
+                "productId": 54,
+                "xMin": 269,
+                "yMin": 117,
+                "xMax": 388,
+                "yMax": 237
+            }
+        ]
+    },
+    "back": {
+        "100675": [
+            {
+                "productId": 33,
+                "xMin": 115,
+                "yMin": 756,
+                "xMax": 261,
+                "yMax": 863
+            },
+            {
+                "productId": 55,
+                "xMin": 260,
+                "yMin": 754,
+                "xMax": 405,
+                "yMax": 861
+            },
+            {
+                "productId": 18,
+                "xMin": 406,
+                "yMin": 748,
+                "xMax": 616,
+                "yMax": 856
+            },
+            {
+                "productId": 34,
+                "xMin": 121,
+                "yMin": 660,
+                "xMax": 267,
+                "yMax": 756
+            },
+            {
+                "productId": 56,
+                "xMin": 266,
+                "yMin": 659,
+                "xMax": 409,
+                "yMax": 754
+            },
+            {
+                "productId": 19,
+                "xMin": 411,
+                "yMin": 651,
+                "xMax": 622,
+                "yMax": 749
+            }
+        ],
+        "4035371": [
+            {
+                "productId": 35,
+                "xMin": 113,
+                "yMin": 544,
+                "xMax": 282,
+                "yMax": 660
+            },
+            {
+                "productId": 36,
+                "xMin": 118,
+                "yMin": 426,
+                "xMax": 284,
+                "yMax": 545
+            },
+            {
+                "productId": 63,
+                "xMin": 302,
+                "yMin": 363,
+                "xMax": 409,
+                "yMax": 477
+            }
+        ],
+        "4031573": [
+            {
+                "productId": 57,
+                "xMin": 287,
+                "yMin": 595,
+                "xMax": 411,
+                "yMax": 659
+            }
+        ],
+        "4032544": [
+            {
+                "productId": 58,
+                "xMin": 412,
+                "yMin": 594,
+                "xMax": 506,
+                "yMax": 653
+            },
+            {
+                "productId": 20,
+                "xMin": 506,
+                "yMin": 594,
+                "xMax": 603,
+                "yMax": 652
+            },
+            {
+                "productId": 21,
+                "xMin": 509,
+                "yMin": 536,
+                "xMax": 606,
+                "yMax": 595
+            },
+            {
+                "productId": 60,
+                "xMin": 416,
+                "yMin": 535,
+                "xMax": 509,
+                "yMax": 594
+            }
+        ],
+        "4031973": [
+            {
+                "productId": 59,
+                "xMin": 289,
+                "yMin": 535,
+                "xMax": 416,
+                "yMax": 595
+            },
+            {
+                "productId": 61,
+                "xMin": 284,
+                "yMin": 476,
+                "xMax": 410,
+                "yMax": 536
+            }
+        ],
+        "4032389": [
+            {
+                "productId": 22,
+                "xMin": 504,
+                "yMin": 478,
+                "xMax": 603,
+                "yMax": 536
+            },
+            {
+                "productId": 62,
+                "xMin": 412,
+                "yMin": 479,
+                "xMax": 504,
+                "yMax": 535
+            }
+        ],
+        "4032031": [
+            {
+                "productId": 23,
+                "xMin": 410,
+                "yMin": 387,
+                "xMax": 597,
+                "yMax": 479
+            }
+        ],
+        "4031593": [
+            {
+                "productId": 37,
+                "xMin": 118,
+                "yMin": 318,
+                "xMax": 298,
+                "yMax": 427
+            },
+            {
+                "productId": 64,
+                "xMin": 297,
+                "yMin": 260,
+                "xMax": 404,
+                "yMax": 363
+            }
+        ],
+        "4032143": [
+            {
+                "productId": 24,
+                "xMin": 407,
+                "yMin": 286,
+                "xMax": 587,
+                "yMax": 389
+            }
+        ],
+        "4032227": [
+            {
+                "productId": 38,
+                "xMin": 108,
+                "yMin": 197,
+                "xMax": 293,
+                "yMax": 320
+            }
+        ],
+        "4031691": [
+            {
+                "productId": 25,
+                "xMin": 403,
+                "yMin": 177,
+                "xMax": 579,
+                "yMax": 287
+            }
+        ],
+        "4031613": [
+            {
+                "productId": 65,
+                "xMin": 292,
+                "yMin": 151,
+                "xMax": 403,
+                "yMax": 261
+            }
+        ]
+    },
+    "left": {
+        "100675": [
+            {
+                "productId": 10,
+                "xMin": 456,
+                "yMin": 781,
+                "xMax": 617,
+                "yMax": 893
+            },
+            {
+                "productId": 18,
+                "xMin": 150,
+                "yMin": 781,
+                "xMax": 302,
+                "yMax": 892
+            },
+            {
+                "productId": 1,
+                "xMin": 302,
+                "yMin": 782,
+                "xMax": 456,
+                "yMax": 892
+            },
+            {
+                "productId": 2,
+                "xMin": 302,
+                "yMin": 680,
+                "xMax": 456,
+                "yMax": 782
+            },
+            {
+                "productId": 19,
+                "xMin": 143,
+                "yMin": 677,
+                "xMax": 302,
+                "yMax": 782
+            },
+            {
+                "productId": 11,
+                "xMin": 456,
+                "yMin": 680,
+                "xMax": 618,
+                "yMax": 782
+            }
+        ],
+        "4032308": [
+            {
+                "productId": 12,
+                "xMin": 460,
+                "yMin": 617,
+                "xMax": 595,
+                "yMax": 680
+            },
+            {
+                "productId": 3,
+                "xMin": 319,
+                "yMin": 613,
+                "xMax": 459,
+                "yMax": 680
+            },
+            {
+                "productId": 13,
+                "xMin": 471,
+                "yMin": 551,
+                "xMax": 616,
+                "yMax": 618
+            },
+            {
+                "productId": 4,
+                "xMin": 333,
+                "yMin": 549,
+                "xMax": 460,
+                "yMax": 614
+            }
+        ],
+        "4032544": [
+            {
+                "productId": 20,
+                "xMin": 165,
+                "yMin": 614,
+                "xMax": 307,
+                "yMax": 678
+            },
+            {
+                "productId": 21,
+                "xMin": 163,
+                "yMin": 551,
+                "xMax": 307,
+                "yMax": 614
+            }
+        ],
+        "402619": [
+            {
+                "productId": 14,
+                "xMin": 460,
+                "yMin": 467,
+                "xMax": 588,
+                "yMax": 552
+            },
+            {
+                "productId": 5,
+                "xMin": 337,
+                "yMin": 472,
+                "xMax": 460,
+                "yMax": 550
+            }
+        ],
+        "4032389": [
+            {
+                "productId": 22,
+                "xMin": 167,
+                "yMin": 487,
+                "xMax": 310,
+                "yMax": 552
+            }
+        ],
+        "4032031": [
+            {
+                "productId": 6,
+                "xMin": 250,
+                "yMin": 384,
+                "xMax": 315,
+                "yMax": 487
+            },
+            {
+                "productId": 23,
+                "xMin": 185,
+                "yMin": 384,
+                "xMax": 250,
+                "yMax": 487
+            }
+        ],
+        "4031521": [
+            {
+                "productId": 7,
+                "xMin": 314,
+                "yMin": 399,
+                "xMax": 453,
+                "yMax": 472
+            }
+        ],
+        "4032143": [
+            {
+                "productId": 15,
+                "xMin": 453,
+                "yMin": 349,
+                "xMax": 593,
+                "yMax": 467
+            },
+            {
+                "productId": 8,
+                "xMin": 318,
+                "yMin": 282,
+                "xMax": 451,
+                "yMax": 400
+            },
+            {
+                "productId": 24,
+                "xMin": 189,
+                "yMin": 268,
+                "xMax": 318,
+                "yMax": 383
+            }
+        ],
+        "4031936": [
+            {
+                "productId": 16,
+                "xMin": 451,
+                "yMin": 228,
+                "xMax": 589,
+                "yMax": 349
+            }
+        ],
+        "4031593": [
+            {
+                "productId": 9,
+                "xMin": 320,
+                "yMin": 161,
+                "xMax": 450,
+                "yMax": 282
+            },
+            {
+                "productId": 17,
+                "xMin": 450,
+                "yMin": 103,
+                "xMax": 586,
+                "yMax": 228
+            }
+        ],
+        "4031691": [
+            {
+                "productId": 25,
+                "xMin": 190,
+                "yMin": 144,
+                "xMax": 321,
+                "yMax": 269
+            }
+        ],
+        "4031613": [
+            {
+                "productId": 26,
+                "xMin": 322,
+                "yMin": 43,
+                "xMax": 450,
+                "yMax": 162
+            }
+        ]
+    },
+    "right": {
+        "100675": [
+            {
+                "productId": 33,
+                "xMin": 325,
+                "yMin": 773,
+                "xMax": 561,
+                "yMax": 895
+            },
+            {
+                "productId": 39,
+                "xMin": 97,
+                "yMin": 774,
+                "xMax": 325,
+                "yMax": 895
+            },
+            {
+                "productId": 40,
+                "xMin": 99,
+                "yMin": 674,
+                "xMax": 324,
+                "yMax": 775
+            },
+            {
+                "productId": 34,
+                "xMin": 324,
+                "yMin": 674,
+                "xMax": 555,
+                "yMax": 774
+            }
+        ],
+        "4035371": [
+            {
+                "productId": 35,
+                "xMin": 424,
+                "yMin": 549,
+                "xMax": 539,
+                "yMax": 675
+            },
+            {
+                "productId": 27,
+                "xMin": 198,
+                "yMin": 549,
+                "xMax": 307,
+                "yMax": 674
+            },
+            {
+                "productId": 28,
+                "xMin": 313,
+                "yMin": 549,
+                "xMax": 424,
+                "yMax": 674
+            },
+            {
+                "productId": 41,
+                "xMin": 97,
+                "yMin": 548,
+                "xMax": 197,
+                "yMax": 674
+            },
+            {
+                "productId": 36,
+                "xMin": 424,
+                "yMin": 423,
+                "xMax": 535,
+                "yMax": 550
+            },
+            {
+                "productId": 29,
+                "xMin": 197,
+                "yMin": 423,
+                "xMax": 305,
+                "yMax": 550
+            },
+            {
+                "productId": 30,
+                "xMin": 317,
+                "yMin": 425,
+                "xMax": 424,
+                "yMax": 549
+            },
+            {
+                "productId": 42,
+                "xMin": 100,
+                "yMin": 422,
+                "xMax": 197,
+                "yMax": 548
+            }
+        ],
+        "4031593": [
+            {
+                "productId": 37,
+                "xMin": 381,
+                "yMin": 304,
+                "xMax": 524,
+                "yMax": 424
+            },
+            {
+                "productId": 31,
+                "xMin": 238,
+                "yMin": 307,
+                "xMax": 377,
+                "yMax": 423
+            }
+        ],
+        "4032143": [
+            {
+                "productId": 43,
+                "xMin": 110,
+                "yMin": 306,
+                "xMax": 238,
+                "yMax": 422
+            }
+        ],
+        "4031613": [
+            {
+                "productId": 32,
+                "xMin": 244,
+                "yMin": 188,
+                "xMax": 364,
+                "yMax": 307
+            }
+        ],
+        "100750": [
+            {
+                "productId": 44,
+                "xMin": 111,
+                "yMin": 176,
+                "xMax": 245,
+                "yMax": 306
+            }
+        ],
+        "4032227": [
+            {
+                "productId": 38,
+                "xMin": 363,
+                "yMin": 174,
+                "xMax": 511,
+                "yMax": 305
+            }
+        ]
+    }
+}

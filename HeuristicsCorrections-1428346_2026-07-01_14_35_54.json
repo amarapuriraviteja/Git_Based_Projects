@@ -1,0 +1,127 @@
+{
+  "sscc": "1428346",
+  "pallet_run_date": "2026-07-01",
+  "wrapper_name": "Gulf_Birmingham_W3",
+  "expected_weight": 1603.2,
+  "actual_weight": 1615.0,
+  "threshold_actual_weight": 13.05,
+  "heuristic_log": [
+    {
+      "heuristic_name": "Hidden_layer",
+      "correction": [
+        {
+          "sku": "4031573",
+          "upc": "071990000486",
+          "adjusted_quantity": 0.5,
+          "product_Id": null,
+          "merged_product_Id": null,
+          "pallet_face_id": null
+        }
+      ]
+    },
+    {
+      "heuristic_name": "Hidden_layer",
+      "correction": [
+        {
+          "sku": "4031573",
+          "upc": "071990000486",
+          "adjusted_quantity": 0.5,
+          "product_Id": null,
+          "merged_product_Id": null,
+          "pallet_face_id": null
+        }
+      ]
+    },
+    {
+      "heuristic_name": "Hidden_layer",
+      "correction": [
+        {
+          "sku": "4031573",
+          "upc": "071990000486",
+          "adjusted_quantity": 0.5,
+          "product_Id": null,
+          "merged_product_Id": null,
+          "pallet_face_id": null
+        }
+      ]
+    },
+    {
+      "heuristic_name": "Hidden_layer",
+      "correction": [
+        {
+          "sku": "4032308",
+          "upc": "034100576363",
+          "adjusted_quantity": 0.5,
+          "product_Id": null,
+          "merged_product_Id": null,
+          "pallet_face_id": null
+        }
+      ]
+    },
+    {
+      "heuristic_name": "Hidden_layer",
+      "correction": [
+        {
+          "sku": "4032308",
+          "upc": "034100576363",
+          "adjusted_quantity": 0.5,
+          "product_Id": null,
+          "merged_product_Id": null,
+          "pallet_face_id": null
+        }
+      ]
+    },
+    {
+      "heuristic_name": "Hidden_layer",
+      "correction": [
+        {
+          "sku": "4031521",
+          "upc": "071990000479",
+          "adjusted_quantity": 0.5,
+          "product_Id": null,
+          "merged_product_Id": null,
+          "pallet_face_id": null
+        }
+      ]
+    },
+    {
+      "heuristic_name": "Hidden_layer",
+      "correction": [
+        {
+          "sku": "4031521",
+          "upc": "071990000479",
+          "adjusted_quantity": 0.5,
+          "product_Id": null,
+          "merged_product_Id": null,
+          "pallet_face_id": null
+        }
+      ]
+    },
+    {
+      "heuristic_name": "Hidden_layer",
+      "correction": [
+        {
+          "sku": "4031973",
+          "upc": "034100016364",
+          "adjusted_quantity": 0.5,
+          "product_Id": null,
+          "merged_product_Id": null,
+          "pallet_face_id": null
+        }
+      ]
+    },
+    {
+      "heuristic_name": "Hidden_layer",
+      "correction": [
+        {
+          "sku": "4031973",
+          "upc": "034100016364",
+          "adjusted_quantity": 0.5,
+          "product_Id": null,
+          "merged_product_Id": null,
+          "pallet_face_id": null
+        }
+      ]
+    }
+  ]
+}
